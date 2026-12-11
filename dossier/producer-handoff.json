@@ -1,0 +1,2790 @@
+{
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "schema": "qualia.anatomy.producer-handoff/v1",
+  "job": "LIMB-ANKLE-JOINTS",
+  "assetId": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-talocrural-mortise-subtalar-tibiofibular-syndesmosis-deltoid-lateral-collateral-and-plantar-calcaneonavicular-spring-ligaments-skl2:r3",
+  "producer": "w79-p5-limb-ankle-joints-bilateral",
+  "memberKey": "outputs/female-bilateral-talocrural-mortise-subtalar-tibiofibular-syndesmosis-deltoid-lateral-collateral-and-plantar-calcaneonavicular-spring-ligaments-skl2.10d",
+  "scope": "Paired synthetic adult female distal tibia/fibula and hindfoot. Registered tibiotalar capsular reflection, posterior talocalcaneal synovial capsule and distal tibiofibular recess, deltoid complex, ATFL/CFL/PTFL, interosseous talocalcaneal and distal tibiofibular ligaments, and plantar calcaneonavicular spring bundles.",
+  "openScope": "Finite joint-preparation and synovial reflection windows. The lateral osseous sinus tarsi opens in the exposed separate chart; the posterior articular capsule has a distinct measured perimeter. Coordinate-matched ligament footprints and synthetic motion do not imply stress, full soft-tissue envelope reconstruction, donor measurements, diagnosis or visitor/clinical qualification. The tibiotalar-to-distal-syndesmotic continuity is verified through the exact joined native capsule, while locally closed diagnostic fields use finite section bounds. Actual coarse nearest-node wall shortcuts, when present, are separately measured in the proof.",
+  "reopenMatch": true,
+  "threeViews": {
+    "front": {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/preview/front-view-assumed.png",
+      "sha256": "68256c9ace3608f06d392c12a2532b9d58dab0a8587e36e7a920ce23d9538324",
+      "bytes": 366546
+    },
+    "side": {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/preview/side-view-assumed.png",
+      "sha256": "0ef824ccef14980f4fc4d1c33babbd9be92dee4bac8f7b23f38c4caaa99855ae",
+      "bytes": 339341
+    },
+    "threeQuarter": {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/preview/three-quarter-view-assumed.png",
+      "sha256": "c7e7deab1249bc95dbc58c5ba940f9e2f6b76b13358d3c40ab754cf6e04d254e",
+      "bytes": 478424
+    }
+  },
+  "strictHmc": {
+    "path": "\\\\?\\C:\\github\\synth\\production\\anatomy-wave79\\limb-ankle-joints-bilateral-r3\\semantic-repair\\strict\\female-bilateral-talocrural-mortise-subtalar-tibiofibular-syndesmosis-deltoid-lateral-collateral-and-plantar-calcaneonavicular-spring-ligaments-skl2.hmc",
+    "sha256": "4413929f9dd6837b0f79856bd339635afbb1fe84f793ca31385960aeeb224ae1",
+    "bytes": 46677161
+  },
+  "targetReviews": {
+    "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-talocrural-mortise-subtalar-tibiofibular-syndesmosis-deltoid-lateral-collateral-and-plantar-calcaneonavicular-spring-ligaments-skl2:r3#bilateral-talocrural-mortise-synovial-cavity": {
+      "side": "left",
+      "mode": "enclosed",
+      "member": "outputs/sections/left-coronal-registered-tibiotalar-plafond.json",
+      "sourceSha256": "ced476e57116f3a6f66f605609a51e3b0235b59327509d371e109892c3ae7046",
+      "genuineLumenTriangles": 21406,
+      "excludedBoundaryTriangles": 272,
+      "offTargetComponents": 0,
+      "boundaryComparison": {
+        "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+        "license": "CC BY-NC-ND 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "field": {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h-pad3/left-mortise-fitted/export/left-mortise.sdfb",
+          "sha256": "5f1ddc4ee1166e1142f4831d966bf4788c641ad87727941a38b554353b0f24b9",
+          "bytes": 1450432
+        },
+        "leaf": {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h-pad3/left-mortise-fitted/export/left-mortise.10d",
+          "sha256": "ced476e57116f3a6f66f605609a51e3b0235b59327509d371e109892c3ae7046",
+          "bytes": 1470336
+        },
+        "descriptor": {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h-pad3/left-mortise-fitted/export/sections/left-coronal-registered-tibiotalar-plafond.json",
+          "sha256": "e5263bf50317a3b3035c1cc70e16c96c91e078be54b844a8f3e85577da3917a5",
+          "bytes": 1489
+        },
+        "planeABCD": [
+          0.0,
+          1.0,
+          0.0,
+          -0.06
+        ],
+        "wallTriangles": 4604,
+        "qualifiedIntactTissueTriangles": null,
+        "rawLumenTriangles": 21678,
+        "trianglesWithAllVerticesInRealLumen": 21406,
+        "excludedBoundaryTriangles": 272,
+        "closedNativeComponents": [
+          {
+            "nativeTriangles": 21678,
+            "centroidInsideRealFluid": 21641
+          }
+        ],
+        "offTargetComponents": 0,
+        "exactNativeAreasMm2": [
+          155.3364677028
+        ]
+      },
+      "sameFrameNativeAssembledReference": {
+        "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/parts/left/mortise-connected-capsule.10d",
+        "sha256": "5515089e5258738c0d938d86f5a85e7a0b5670c89e232a2116088f461724d502",
+        "bytes": 51584
+      },
+      "sameFrameAreaErrorMm2": 0.0020856291999962195,
+      "counterparts": [
+        {
+          "side": "right",
+          "mode": "enclosed",
+          "member": "outputs/sections/right-coronal-registered-tibiotalar-plafond.json",
+          "sourceSha256": "c734d76e3f9597fcc1896cb34931656f553fe09dcd0ebc98776e04ba6aab9cf8",
+          "genuineLumenTriangles": 18026,
+          "excludedBoundaryTriangles": 248,
+          "offTargetComponents": 0,
+          "boundaryComparison": {
+            "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+            "license": "CC BY-NC-ND 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+            "field": {
+              "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-c/right-mortise-fitted/export/right-mortise.sdfb",
+              "sha256": "b8fce3be92e070e1c3e046edb7e42411e4106f326001e523103aa2d8e0013cc9",
+              "bytes": 987328
+            },
+            "leaf": {
+              "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-c/right-mortise-fitted/export/right-mortise.10d",
+              "sha256": "c734d76e3f9597fcc1896cb34931656f553fe09dcd0ebc98776e04ba6aab9cf8",
+              "bytes": 1007232
+            },
+            "descriptor": {
+              "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-c/right-mortise-fitted/export/sections/right-coronal-registered-tibiotalar-plafond.json",
+              "sha256": "2d7d407c0b72bc4a6f4c355b01d9cbef4c3a77b92ebafd45fc452362f0c6e09c",
+              "bytes": 1492
+            },
+            "planeABCD": [
+              0.0,
+              1.0,
+              0.0,
+              -0.06072
+            ],
+            "wallTriangles": 3936,
+            "qualifiedIntactTissueTriangles": null,
+            "rawLumenTriangles": 18274,
+            "trianglesWithAllVerticesInRealLumen": 18026,
+            "excludedBoundaryTriangles": 248,
+            "closedNativeComponents": [
+              {
+                "nativeTriangles": 18274,
+                "centroidInsideRealFluid": 18256
+              }
+            ],
+            "offTargetComponents": 0,
+            "exactNativeAreasMm2": [
+              155.3520635189
+            ]
+          },
+          "sameFrameNativeAssembledReference": {
+            "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/parts/right/mortise-connected-capsule.10d",
+            "sha256": "f6f6abb840961be55afb535cb8703282e70d742537200e8c617ff4857dc472ff",
+            "bytes": 51840
+          },
+          "sameFrameAreaErrorMm2": 0.0006865258499999527
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/registered-cavity-proofs.json",
+          "sha256": "a5a8c60a9fe01bcefb77df03dd6c1b138fad59f0d2c9ea26c4d91897abb9f7ac",
+          "bytes": 233458
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/assembled-native-anatomy-proof.json",
+          "sha256": "c1f3108f5c4a485b9719489ca1b90dc93e00a0f592669b793bb12bef23b97b53",
+          "bytes": 120131
+        }
+      ]
+    },
+    "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-talocrural-mortise-subtalar-tibiofibular-syndesmosis-deltoid-lateral-collateral-and-plantar-calcaneonavicular-spring-ligaments-skl2:r3#bilateral-subtalar-talocalcaneal-synovial-cavity": {
+      "side": "left",
+      "mode": "enclosed",
+      "member": "outputs/sections/left-coronal-posterior-subtalar-capsule.json",
+      "sourceSha256": "e8310c670e03419d7c739f3bb3eadbf20da5a621284d84b171d73556e797ff71",
+      "genuineLumenTriangles": 2893,
+      "excludedBoundaryTriangles": 425,
+      "offTargetComponents": 0,
+      "boundaryComparison": {
+        "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+        "license": "CC BY-NC-ND 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "field": {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/left-posterior-subtalar-fitted/export/left-posterior-subtalar.sdfb",
+          "sha256": "863890caeafe5fddc9a0b81d45b34c94705f77befc6d3d791121a34ef9410478",
+          "bytes": 754624
+        },
+        "leaf": {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/left-posterior-subtalar-fitted/export/left-posterior-subtalar.10d",
+          "sha256": "e8310c670e03419d7c739f3bb3eadbf20da5a621284d84b171d73556e797ff71",
+          "bytes": 800064
+        },
+        "descriptor": {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/left-posterior-subtalar-fitted/export/sections/left-coronal-posterior-subtalar-capsule.json",
+          "sha256": "6fa3f32efec2786e65e2a594c47296e8b1514ac42434477daee8cfe05b4b5d92",
+          "bytes": 1490
+        },
+        "planeABCD": [
+          0.0,
+          1.0,
+          0.0,
+          -0.043
+        ],
+        "wallTriangles": 2804,
+        "qualifiedIntactTissueTriangles": null,
+        "rawLumenTriangles": 3318,
+        "trianglesWithAllVerticesInRealLumen": 2893,
+        "excludedBoundaryTriangles": 425,
+        "closedNativeComponents": [
+          {
+            "nativeTriangles": 3318,
+            "centroidInsideRealFluid": 3290
+          }
+        ],
+        "offTargetComponents": 0,
+        "exactNativeAreasMm2": [
+          13.5533767514
+        ]
+      },
+      "sameFrameNativeAssembledReference": {
+        "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/parts/left/posterior-subtalar-capsule.10d",
+        "sha256": "9df74471566348e216f38a6f3b12045f18965c575c970140c3fc5ae601269d3f",
+        "bytes": 44288
+      },
+      "sameFrameAreaErrorMm2": 0.0,
+      "counterparts": [
+        {
+          "side": "right",
+          "mode": "enclosed",
+          "member": "outputs/sections/right-coronal-posterior-subtalar-capsule.json",
+          "sourceSha256": "b957a3c0c63638222f4054a50ecdaafa3ae16172c11929b7dced47fcedc466df",
+          "genuineLumenTriangles": 2828,
+          "excludedBoundaryTriangles": 450,
+          "offTargetComponents": 0,
+          "boundaryComparison": {
+            "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+            "license": "CC BY-NC-ND 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+            "field": {
+              "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/right-posterior-subtalar-fitted/export/right-posterior-subtalar.sdfb",
+              "sha256": "57eda559b7d70878eadc81c9c8c48578f11f9155d0ca422732d2ed28d763c1ff",
+              "bytes": 748864
+            },
+            "leaf": {
+              "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/right-posterior-subtalar-fitted/export/right-posterior-subtalar.10d",
+              "sha256": "b957a3c0c63638222f4054a50ecdaafa3ae16172c11929b7dced47fcedc466df",
+              "bytes": 794368
+            },
+            "descriptor": {
+              "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/right-posterior-subtalar-fitted/export/sections/right-coronal-posterior-subtalar-capsule.json",
+              "sha256": "df51b546b9413562f89959d5dbe6efa94bae2bc8c2e750c1f4548e93ad78a316",
+              "bytes": 1493
+            },
+            "planeABCD": [
+              0.0,
+              1.0,
+              0.0,
+              -0.043516
+            ],
+            "wallTriangles": 2864,
+            "qualifiedIntactTissueTriangles": null,
+            "rawLumenTriangles": 3278,
+            "trianglesWithAllVerticesInRealLumen": 2828,
+            "excludedBoundaryTriangles": 450,
+            "closedNativeComponents": [
+              {
+                "nativeTriangles": 3278,
+                "centroidInsideRealFluid": 3220
+              }
+            ],
+            "offTargetComponents": 0,
+            "exactNativeAreasMm2": [
+              13.64888718835
+            ]
+          },
+          "sameFrameNativeAssembledReference": {
+            "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/parts/right/posterior-subtalar-capsule.10d",
+            "sha256": "7173da62d540d4a6b2d9993b5a53f943b10d392af378928b1711899f44eab40c",
+            "bytes": 44352
+          },
+          "sameFrameAreaErrorMm2": 0.0
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/registered-cavity-proofs.json",
+          "sha256": "a5a8c60a9fe01bcefb77df03dd6c1b138fad59f0d2c9ea26c4d91897abb9f7ac",
+          "bytes": 233458
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/assembled-native-anatomy-proof.json",
+          "sha256": "c1f3108f5c4a485b9719489ca1b90dc93e00a0f592669b793bb12bef23b97b53",
+          "bytes": 120131
+        }
+      ]
+    },
+    "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-talocrural-mortise-subtalar-tibiofibular-syndesmosis-deltoid-lateral-collateral-and-plantar-calcaneonavicular-spring-ligaments-skl2:r3#bilateral-tibiofibular-syndesmotic-recess-lumen": {
+      "side": "left",
+      "mode": "enclosed",
+      "member": "outputs/sections/left-axial-registered-distal-syndesmotic-recess.json",
+      "sourceSha256": "51fa2c5b6aa6c9eaf5bc559824441f0c6c583e84ea67284ad433cd5be9d52df0",
+      "genuineLumenTriangles": 7735,
+      "excludedBoundaryTriangles": 137,
+      "offTargetComponents": 0,
+      "boundaryComparison": {
+        "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+        "license": "CC BY-NC-ND 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "field": {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-c/left-syndesmotic-recess-fitted/export/left-syndesmotic-recess.sdfb",
+          "sha256": "a3ebb23095e6879d3271a27b221497f841e04ea6ee8d6500d65cfdd5b155d5a7",
+          "bytes": 693568
+        },
+        "leaf": {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-c/left-syndesmotic-recess-fitted/export/left-syndesmotic-recess.10d",
+          "sha256": "51fa2c5b6aa6c9eaf5bc559824441f0c6c583e84ea67284ad433cd5be9d52df0",
+          "bytes": 713472
+        },
+        "descriptor": {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-c/left-syndesmotic-recess-fitted/export/sections/left-axial-registered-distal-syndesmotic-recess.json",
+          "sha256": "5ab740ee3b5cad7b95ddc38bc6d62115173a00248a4e146a4e03a1035dd5fe83",
+          "bytes": 1491
+        },
+        "planeABCD": [
+          0.0,
+          0.0,
+          1.0,
+          -0.071
+        ],
+        "wallTriangles": 3920,
+        "qualifiedIntactTissueTriangles": null,
+        "rawLumenTriangles": 7872,
+        "trianglesWithAllVerticesInRealLumen": 7735,
+        "excludedBoundaryTriangles": 137,
+        "closedNativeComponents": [
+          {
+            "nativeTriangles": 7872,
+            "centroidInsideRealFluid": 7869
+          }
+        ],
+        "offTargetComponents": 0,
+        "exactNativeAreasMm2": [
+          25.98904814715
+        ]
+      },
+      "sameFrameNativeAssembledReference": {
+        "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/parts/left/mortise-connected-capsule.10d",
+        "sha256": "5515089e5258738c0d938d86f5a85e7a0b5670c89e232a2116088f461724d502",
+        "bytes": 51584
+      },
+      "sameFrameAreaErrorMm2": 0.0001369896999996456,
+      "counterparts": [
+        {
+          "side": "right",
+          "mode": "enclosed",
+          "member": "outputs/sections/right-axial-registered-distal-syndesmotic-recess.json",
+          "sourceSha256": "146a524f6b314f9641ff012fbd8b61e616d0232dca2f0c63754adf2ac01d2bf1",
+          "genuineLumenTriangles": 7704,
+          "excludedBoundaryTriangles": 258,
+          "offTargetComponents": 0,
+          "boundaryComparison": {
+            "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+            "license": "CC BY-NC-ND 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+            "field": {
+              "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-c/right-syndesmotic-recess-fitted/export/right-syndesmotic-recess.sdfb",
+              "sha256": "b51dcc1e2008888fcd1d849df7ca4a71a362a688d4060db3f0e11359bf2a9928",
+              "bytes": 703936
+            },
+            "leaf": {
+              "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-c/right-syndesmotic-recess-fitted/export/right-syndesmotic-recess.10d",
+              "sha256": "146a524f6b314f9641ff012fbd8b61e616d0232dca2f0c63754adf2ac01d2bf1",
+              "bytes": 723840
+            },
+            "descriptor": {
+              "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-c/right-syndesmotic-recess-fitted/export/sections/right-axial-registered-distal-syndesmotic-recess.json",
+              "sha256": "f010e93a3c3b1ea147274c4066f4aca1aee0b99242384588159c4f22f732c38d",
+              "bytes": 1491
+            },
+            "planeABCD": [
+              0.0,
+              0.0,
+              1.0,
+              -0.071
+            ],
+            "wallTriangles": 4012,
+            "qualifiedIntactTissueTriangles": null,
+            "rawLumenTriangles": 7962,
+            "trianglesWithAllVerticesInRealLumen": 7704,
+            "excludedBoundaryTriangles": 258,
+            "closedNativeComponents": [
+              {
+                "nativeTriangles": 7962,
+                "centroidInsideRealFluid": 7955
+              }
+            ],
+            "offTargetComponents": 0,
+            "exactNativeAreasMm2": [
+              26.24041040065
+            ]
+          },
+          "sameFrameNativeAssembledReference": {
+            "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/parts/right/mortise-connected-capsule.10d",
+            "sha256": "f6f6abb840961be55afb535cb8703282e70d742537200e8c617ff4857dc472ff",
+            "bytes": 51840
+          },
+          "sameFrameAreaErrorMm2": 1.1622900000674008e-05
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/registered-cavity-proofs.json",
+          "sha256": "a5a8c60a9fe01bcefb77df03dd6c1b138fad59f0d2c9ea26c4d91897abb9f7ac",
+          "bytes": 233458
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/assembled-native-anatomy-proof.json",
+          "sha256": "c1f3108f5c4a485b9719489ca1b90dc93e00a0f592669b793bb12bef23b97b53",
+          "bytes": 120131
+        }
+      ]
+    }
+  },
+  "planeReviews": {
+    "coronal-bilateral-talocrural-subtalar-mortise": {
+      "member": "outputs/history/unscored-exact-primary/coronal-bilateral-talocrural-subtalar-mortise.json",
+      "planeABCD": [
+        0,
+        1,
+        0,
+        -0.046
+      ],
+      "sourceSha256": "2a12c12fca082cc32a02cea40249d0946447f66161f8a6ccafb1466a56bdf686",
+      "exactDescriptor": {
+        "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-exact-primary-controls/export/coronal-bilateral-talocrural-subtalar-mortise.json",
+        "sha256": "b7e3703662b7cd8f854ac72061e09adac867307d8072c06fba465d0dc81507f1",
+        "bytes": 1107
+      },
+      "activeTissueMember": "outputs/controls/coronal-bilateral-talocrural-subtalar-mortise.10d",
+      "wholeTissueControl": {
+        "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/controls/coronal-bilateral-talocrural-subtalar-mortise.10d",
+        "sha256": "40b631625f981a204f37a5a42bbdefb92e6153bb8e5e63107a0b03004ad2cd07",
+        "bytes": 236992
+      },
+      "reason": "Exact full bilateral reference. Native tissue-only clip preserves mixed joint topology; registered local cuts qualify individual named compartments."
+    },
+    "axial-bilateral-syndesmosis-deltoid-atfl": {
+      "member": "outputs/history/unscored-exact-primary/axial-bilateral-syndesmosis-deltoid-atfl.json",
+      "planeABCD": [
+        0,
+        0,
+        1,
+        -0.062
+      ],
+      "sourceSha256": "2a12c12fca082cc32a02cea40249d0946447f66161f8a6ccafb1466a56bdf686",
+      "exactDescriptor": {
+        "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-exact-primary-controls/export/axial-bilateral-syndesmosis-deltoid-atfl.json",
+        "sha256": "90d7633db8fc93514752f5c156ea086e6c82f15d2dea7a103b42fbecb7552fde",
+        "bytes": 1108
+      },
+      "activeTissueMember": "outputs/controls/axial-bilateral-syndesmosis-deltoid-atfl.10d",
+      "wholeTissueControl": {
+        "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/controls/axial-bilateral-syndesmosis-deltoid-atfl.10d",
+        "sha256": "e4dcb61e0868ab9393feebffd80cac5624e7c702d266f11bc6ba7b24c1cf58e3",
+        "bytes": 331904
+      },
+      "reason": "Exact full bilateral reference. Native tissue-only clip preserves mixed joint topology; registered local cuts qualify individual named compartments."
+    },
+    "sagittal-tibiotalar-calcaneonavicular-spring": {
+      "member": "outputs/history/unscored-exact-primary/sagittal-tibiotalar-calcaneonavicular-spring.json",
+      "planeABCD": [
+        1,
+        0,
+        0,
+        -0.054
+      ],
+      "sourceSha256": "2a12c12fca082cc32a02cea40249d0946447f66161f8a6ccafb1466a56bdf686",
+      "exactDescriptor": {
+        "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-exact-primary-controls/export/sagittal-tibiotalar-calcaneonavicular-spring.json",
+        "sha256": "2c6a89aaa4fa153b605abff42967bbe0c2618ba7a6b1687be5f91ee2782f2adf",
+        "bytes": 1109
+      },
+      "activeTissueMember": "outputs/controls/sagittal-tibiotalar-calcaneonavicular-spring.10d",
+      "wholeTissueControl": {
+        "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/controls/sagittal-tibiotalar-calcaneonavicular-spring.10d",
+        "sha256": "7514d8efaf44184733a2b6893aa4d7fe81e216b7f33e0e113e9cdc86c4ba5bea",
+        "bytes": 259904
+      },
+      "reason": "Exact full bilateral reference. Native tissue-only clip preserves mixed joint topology; registered local cuts qualify individual named compartments.",
+      "contralateralSagittalCompanion": {
+        "member": "outputs/controls/sagittal-right-tibiotalar-calcaneonavicular-spring.10d",
+        "planeABCD": [
+          1,
+          0,
+          0,
+          0.054
+        ],
+        "sha256": "065c559bf1774bc65d7383f748e5f6e5c652510da2bc9e54fc42453fe77a9cd4"
+      }
+    }
+  },
+  "artifacts": [
+    {
+      "path": "\\\\?\\C:\\github\\synth\\production\\anatomy-wave79\\limb-ankle-joints-bilateral-r3\\native-h\\primary-connected\\export\\female-bilateral-talocrural-mortise-subtalar-tibiofibular-syndesmosis-deltoid-lateral-collateral-and-plantar-calcaneonavicular-spring-ligaments-skl2.10d",
+      "sha256": "2a12c12fca082cc32a02cea40249d0946447f66161f8a6ccafb1466a56bdf686",
+      "bytes": 719680
+    },
+    {
+      "path": "\\\\?\\C:\\github\\synth\\production\\anatomy-wave79\\limb-ankle-joints-bilateral-r3\\native-h\\primary-connected\\export\\female-bilateral-talocrural-mortise-subtalar-tibiofibular-syndesmosis-deltoid-lateral-collateral-and-plantar-calcaneonavicular-spring-ligaments-skl2.sdfb",
+      "sha256": "8b579502e3b86832674e7dc2aa5bd8e94a893c6dbf153213653ef284cf9cb75a",
+      "bytes": 267328
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-78/evidence/packages/female-right-talocrural-subtalar-deltoid-lateral-ligaments-skl2-r2/element.q42",
+      "sha256": "99b403e087e1ba2b3b157329c428635fcfccfe190b5e82c96a2c5e4996c6adff",
+      "bytes": 14200
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-78/evidence/packages/female-right-talocrural-subtalar-deltoid-lateral-ligaments-skl2-r2/female-right-talocrural-subtalar-deltoid-lateral-ligaments-skl2.10d",
+      "sha256": "2f1b5987648fa996905361017b5075596b5dd43992c7b598d7f93d46a8f2f27a",
+      "bytes": 440128
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-78/evidence/packages/female-right-talocrural-subtalar-deltoid-lateral-ligaments-skl2-r2/female-right-talocrural-subtalar-deltoid-lateral-ligaments-skl2.hmc",
+      "sha256": "c0cc6d7c3a00680186ec87eb562f11c5b579322685cf3ad5b045ae6d59bdd8c3",
+      "bytes": 2548441
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-78/evidence/packages/female-right-talocrural-subtalar-deltoid-lateral-ligaments-skl2-r2/female-right-talocrural-subtalar-deltoid-lateral-ligaments-skl2.q42",
+      "sha256": "de1eb8af9149ef64631da491320ccab12f0a96a673e38b8d79a7a7345c831e18",
+      "bytes": 14200
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-78/evidence/packages/female-right-talocrural-subtalar-deltoid-lateral-ligaments-skl2-r2/female-right-talocrural-subtalar-deltoid-lateral-ligaments-skl2.sdfb",
+      "sha256": "abb2d201a943d67f028d6b86098f9480c86d1057e7223672261e6132fdfcc59c",
+      "bytes": 277696
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/assembled_proof.py",
+      "sha256": "40b13db6418f213e65e5abd3552ce9221a9d8d906abf652eea1b0cc4226b10da",
+      "bytes": 5217
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/author.py",
+      "sha256": "70d02ba23fd177d6c942df23a27c573d2c7c050f7d2e5bf8be0efb312b289090",
+      "bytes": 11450
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/assembled-native-anatomy-proof.json",
+      "sha256": "c1f3108f5c4a485b9719489ca1b90dc93e00a0f592669b793bb12bef23b97b53",
+      "bytes": 120131
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/canonical-pack.vibe",
+      "sha256": "6e750af9058ce043f4cbed78f6409b2c532322d8368c7d8acdd6c25a7ecb73af",
+      "bytes": 10591
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/element.compile.log",
+      "sha256": "efdcfa1c5f5cb2d09bda91a3a1dee62a76de334e2e0711425cf7fcb387158a9c",
+      "bytes": 828
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/element.n3",
+      "sha256": "4db0fe04bcc9027a84599cbdff623b3d9452d7e9142239b135d77e83ba58269c",
+      "bytes": 67925
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/element.q42",
+      "sha256": "083180fa0ebd284e0779263b88d0cb32915165426e504703f7a2768b3f620dcf",
+      "bytes": 10317
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/element.shacl.ttl",
+      "sha256": "a893fb75784f5e155b5dd1944ee1ddea63fad6e1e677e10bf70dc825d6c28308",
+      "bytes": 825
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/element.shex",
+      "sha256": "689c2303f9cb5eba588f62e0c5228355969ec6b6771858201f9d91c28654e4a1",
+      "bytes": 386
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/anatomy/bilateral-ankles.10d",
+      "sha256": "2f4a267fad89383b0054ff6e5fe43d72465f21f5cae43d09e889df9b5e7a6d8a",
+      "bytes": 430080
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/assembled-native-anatomy-proof.json",
+      "sha256": "c1f3108f5c4a485b9719489ca1b90dc93e00a0f592669b793bb12bef23b97b53",
+      "bytes": 120131
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/controls/axial-bilateral-syndesmosis-deltoid-atfl.10d",
+      "sha256": "e4dcb61e0868ab9393feebffd80cac5624e7c702d266f11bc6ba7b24c1cf58e3",
+      "bytes": 331904
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/controls/coronal-bilateral-talocrural-subtalar-mortise.10d",
+      "sha256": "40b631625f981a204f37a5a42bbdefb92e6153bb8e5e63107a0b03004ad2cd07",
+      "bytes": 236992
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/controls/sagittal-right-tibiotalar-calcaneonavicular-spring.10d",
+      "sha256": "065c559bf1774bc65d7383f748e5f6e5c652510da2bc9e54fc42453fe77a9cd4",
+      "bytes": 197376
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/controls/sagittal-tibiotalar-calcaneonavicular-spring.10d",
+      "sha256": "7514d8efaf44184733a2b6893aa4d7fe81e216b7f33e0e113e9cdc86c4ba5bea",
+      "bytes": 259904
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/element.n3",
+      "sha256": "4db0fe04bcc9027a84599cbdff623b3d9452d7e9142239b135d77e83ba58269c",
+      "bytes": 67925
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/element.q42",
+      "sha256": "083180fa0ebd284e0779263b88d0cb32915165426e504703f7a2768b3f620dcf",
+      "bytes": 10317
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/element.shacl.ttl",
+      "sha256": "a893fb75784f5e155b5dd1944ee1ddea63fad6e1e677e10bf70dc825d6c28308",
+      "bytes": 825
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/element.shex",
+      "sha256": "689c2303f9cb5eba588f62e0c5228355969ec6b6771858201f9d91c28654e4a1",
+      "bytes": 386
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/evidence/native-connected-components.json",
+      "sha256": "bdc75bbd764b12b1daa28320376500b0b6606699b8327da676d106b0c45122e9",
+      "bytes": 20375
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/female-bilateral-talocrural-mortise-subtalar-tibiofibular-syndesmosis-deltoid-lateral-collateral-and-plantar-calcaneonavicular-spring-ligaments-skl2.10d",
+      "sha256": "2a12c12fca082cc32a02cea40249d0946447f66161f8a6ccafb1466a56bdf686",
+      "bytes": 719680
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/female-bilateral-talocrural-mortise-subtalar-tibiofibular-syndesmosis-deltoid-lateral-collateral-and-plantar-calcaneonavicular-spring-ligaments-skl2.q42",
+      "sha256": "0a8e745b371ac5654fd566f285ef1329697422d3b9fa71bb6e27d69e221553b0",
+      "bytes": 10317
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/female-bilateral-talocrural-mortise-subtalar-tibiofibular-syndesmosis-deltoid-lateral-collateral-and-plantar-calcaneonavicular-spring-ligaments-skl2.sdfb",
+      "sha256": "8b579502e3b86832674e7dc2aa5bd8e94a893c6dbf153213653ef284cf9cb75a",
+      "bytes": 267328
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/historical-regional/right-ankle-bundle.hmc",
+      "sha256": "c0cc6d7c3a00680186ec87eb562f11c5b579322685cf3ad5b045ae6d59bdd8c3",
+      "bytes": 2548441
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/historical-regional/right-ankle-elementVault.q42",
+      "sha256": "99b403e087e1ba2b3b157329c428635fcfccfe190b5e82c96a2c5e4996c6adff",
+      "bytes": 14200
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/historical-regional/right-ankle-field.sdfb",
+      "sha256": "abb2d201a943d67f028d6b86098f9480c86d1057e7223672261e6132fdfcc59c",
+      "bytes": 277696
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/historical-regional/right-ankle-leaf.10d",
+      "sha256": "2f1b5987648fa996905361017b5075596b5dd43992c7b598d7f93d46a8f2f27a",
+      "bytes": 440128
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/historical-regional/right-ankle-structureVault.q42",
+      "sha256": "de1eb8af9149ef64631da491320ccab12f0a96a673e38b8d79a7a7345c831e18",
+      "bytes": 14200
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/history/lateral-sinus-exposure/left/left-coronal-lateral-sinus-tarsi.json",
+      "sha256": "18ec6c64b7ac37554752ff3c26e309a5b3cc5d68b450e6008ef7021532e922ba",
+      "bytes": 1107
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/history/lateral-sinus-exposure/left/left-coronal-posterior-subtalar.json",
+      "sha256": "031f5589dd94d5419264862f5761ffd7d93f04c94268fb3d6cb7dfc2d172357e",
+      "bytes": 1107
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/history/lateral-sinus-exposure/left/left-subtalar.10d",
+      "sha256": "4d9a1105e097694f4635b6c9810d55506fb8e9993ae6d699520c15072bff66f1",
+      "bytes": 249152
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/history/lateral-sinus-exposure/left/left-subtalar.sdfb",
+      "sha256": "fe5f14a60b88a2209ae72fd22c7b7789dcc652ff22770a03a4b5a9421f319158",
+      "bytes": 216640
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/history/lateral-sinus-exposure/right/right-coronal-lateral-sinus-tarsi.json",
+      "sha256": "1ac40a943f67518aa6e71631fb28a07ec7fe9adbc3a85770cf61393df689034b",
+      "bytes": 1110
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/history/lateral-sinus-exposure/right/right-coronal-posterior-subtalar.json",
+      "sha256": "93805377d4c22e716322a69e9e2801f2c4dcbc4402127498669b2fd970ddc7f9",
+      "bytes": 1110
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/history/lateral-sinus-exposure/right/right-subtalar.10d",
+      "sha256": "7c69c84b86f1b55ce9d1f2d09616901f1846e9a61ecd1069fa6e20d8e01af3a4",
+      "bytes": 249984
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/history/lateral-sinus-exposure/right/right-subtalar.sdfb",
+      "sha256": "e0bb10d850b48d0315e051fdf70021ecb5277b50dd75aca20b1186502a0d9d34",
+      "bytes": 216640
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/history/unscored-exact-primary/axial-bilateral-syndesmosis-deltoid-atfl.json",
+      "sha256": "90d7633db8fc93514752f5c156ea086e6c82f15d2dea7a103b42fbecb7552fde",
+      "bytes": 1108
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/history/unscored-exact-primary/coronal-bilateral-talocrural-subtalar-mortise.json",
+      "sha256": "b7e3703662b7cd8f854ac72061e09adac867307d8072c06fba465d0dc81507f1",
+      "bytes": 1107
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/history/unscored-exact-primary/sagittal-tibiotalar-calcaneonavicular-spring.json",
+      "sha256": "2c6a89aaa4fa153b605abff42967bbe0c2618ba7a6b1687be5f91ee2782f2adf",
+      "bytes": 1109
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/manifest.q42.yaml",
+      "sha256": "3acabcb70ac7e6a09d0f9ed5ba71684e165bc82ba106b8c1d9a27c35f2e40bda",
+      "bytes": 1539
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/motion/pose-dorsiflexion.10d",
+      "sha256": "cc6348d516787742412af6361e9afd967278b6726b5f48418fe468560890cb87",
+      "bytes": 96256
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/motion/pose-inversion.10d",
+      "sha256": "39c22eb7573f24fa8b5ab4ee2f4ac7ce4b98cb24e30cf71aca875b53881707a8",
+      "bytes": 92480
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/motion/pose-neutral.10d",
+      "sha256": "6d3c25b284cd529225c00caa68a1f36b9278acdd3f5f117aa7371e113dadd7cb",
+      "bytes": 96256
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/native-motion-proof.json",
+      "sha256": "3421c112887dc95202bea6851e1e730234fcb0ec26be43f5fe678550135c7f4c",
+      "bytes": 38881
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/native-vault-readback.json",
+      "sha256": "cae211792afbac287cc5cf9842cbfa1f8c41decc8c2a54e3672649d6e69bb593",
+      "bytes": 43035
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/parts/left/aitfl.10d",
+      "sha256": "1024ba1dd8afbd9d09f617e433c99b87169b7999c9ca2ecaab8b20c9ae5e234c",
+      "bytes": 10432
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/parts/left/atfl.10d",
+      "sha256": "ef9b78b3698d4a8c956f5612eb88fd056374f0cfb78b7a2f3dcec72d801f2d85",
+      "bytes": 10432
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/parts/left/calcaneus.10d",
+      "sha256": "71677e03b47be095d93561af8dce52a5ad260c3a47782e8a831da3fdbc67f58f",
+      "bytes": 21184
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/parts/left/cfl.10d",
+      "sha256": "62fabc388bbddd0e42811f864e46bed81776a8b750fd75429734525049c8df3f",
+      "bytes": 10432
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/parts/left/cuboid.10d",
+      "sha256": "b3c7a7348b71139486d746543fbf74642e6f9a1338237d73baeda9b95ff8541a",
+      "bytes": 12864
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/parts/left/deltoid-posterior-tibiotalar.10d",
+      "sha256": "287382d850edb73ea8012e5215044e33e5da1613b8ab0e1c497f7b991fd9f6a3",
+      "bytes": 10496
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/parts/left/deltoid-tibiocalcaneal.10d",
+      "sha256": "2f8d509e557532ad3d5fbb6eaf8d9ceaf62b2fc33cdbb045fa53222e9212d26b",
+      "bytes": 10496
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/parts/left/deltoid-tibionavicular.10d",
+      "sha256": "784ef24db54805799904dde489aa09fe3acb14fa61cfb95c45e4a2ffac92c34d",
+      "bytes": 10496
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/parts/left/fibula.10d",
+      "sha256": "98e7e182dedc2de6f149082eb8f72485210d4e9c20cdf8ce641c0293474a58fa",
+      "bytes": 13824
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/parts/left/interosseous-talocalcaneal.10d",
+      "sha256": "d8f9573126dfd011c40c44070edf09bc89140b8cba2126e3d87ffbd8b67f464b",
+      "bytes": 10496
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/parts/left/interosseous-tibiofibular.10d",
+      "sha256": "0482d48d9eabb57e0ba0a59010179ad5cd9355c1c442339ebe52c5fe9bad49c2",
+      "bytes": 10496
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/parts/left/mortise-connected-capsule.10d",
+      "sha256": "5515089e5258738c0d938d86f5a85e7a0b5670c89e232a2116088f461724d502",
+      "bytes": 51584
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/parts/left/navicular.10d",
+      "sha256": "eaa84756c98a5acf52705df72d5be079cc829e2da59af5f872ccbfb92b2c8aa9",
+      "bytes": 12544
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/parts/left/pitfl.10d",
+      "sha256": "3bad8e37430c8341e279b44704de20afd3899b14eae84ab74cf281536c4f698d",
+      "bytes": 10432
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/parts/left/posterior-subtalar-capsule.10d",
+      "sha256": "9df74471566348e216f38a6f3b12045f18965c575c970140c3fc5ae601269d3f",
+      "bytes": 44288
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/parts/left/ptfl.10d",
+      "sha256": "23002a93f76d75867498acce0ef94437e3fb9c612ee0515c19b4cee1b3c2063d",
+      "bytes": 10432
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/parts/left/spring-plantar-oblique.10d",
+      "sha256": "9fec9d55cd24cce098a9ab4c3ab6c6d3210e021a09b908f25fdbe47076c7ba69",
+      "bytes": 10496
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/parts/left/spring-superomedial.10d",
+      "sha256": "46353711cfb10efd7111e59f3987a15697394fc675c0b22ca702cc94f3c1a935",
+      "bytes": 10496
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/parts/left/talus.10d",
+      "sha256": "04a84015dacab2fbffbe9859743ecdf072e6b756b14345d6ad28ed2c8079edee",
+      "bytes": 15424
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/parts/left/tibia.10d",
+      "sha256": "ee01d1d34231923213483dac366f6e26164930aacfe796cfe0e4d08e11490908",
+      "bytes": 15360
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/parts/right/aitfl.10d",
+      "sha256": "3fade6b916a586ece2ac091632fe7186452a3b5c969909ca4474411e81bb0a0a",
+      "bytes": 10432
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/parts/right/atfl.10d",
+      "sha256": "9d8803eba6c65b1907c2db354fdd5d35c50ed8b647206c893b594290de3d36b8",
+      "bytes": 10432
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/parts/right/calcaneus.10d",
+      "sha256": "50b9f9ad800f96a2ca0063228146d61bf1d29a2f41ffe5c112736bce0545538e",
+      "bytes": 21440
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/parts/right/cfl.10d",
+      "sha256": "026b828f0b3b43e087785c89aca792ab0cb3e08100ffea8d76b6d32f67fa8981",
+      "bytes": 10432
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/parts/right/cuboid.10d",
+      "sha256": "2f9e449fe5b2bd88d4f90416c0ccd16ac0ff745709982c8b8f0c118da2c57b67",
+      "bytes": 12864
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/parts/right/deltoid-posterior-tibiotalar.10d",
+      "sha256": "bfd0c0d0c8ef12e6dcfdee5f2ae30b31adb3484cc89475cffaca07ad9b2716f9",
+      "bytes": 10560
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/parts/right/deltoid-tibiocalcaneal.10d",
+      "sha256": "d77cabe8db372a191789b96881f2b32baa7858b1203c7d057944448b3999c49e",
+      "bytes": 10496
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/parts/right/deltoid-tibionavicular.10d",
+      "sha256": "974ffb01c5a4ae4baffd8eec85925d8e515bc7e86892135160e3165a6eedc384",
+      "bytes": 10496
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/parts/right/fibula.10d",
+      "sha256": "e2c97709e25b9ab8f1d7fd0edbcc07f737733b0a90ec03495bd62aad4af61243",
+      "bytes": 13824
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/parts/right/interosseous-talocalcaneal.10d",
+      "sha256": "dc180c821c2f48d9eb733ae78d426fb4a705bdffce4b2a50c1f0179927559846",
+      "bytes": 10496
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/parts/right/interosseous-tibiofibular.10d",
+      "sha256": "b9df53467930ee1ef76f61d514b8fd78ea872ce1d6d260f39f70b1514ff6ed1c",
+      "bytes": 10496
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/parts/right/mortise-connected-capsule.10d",
+      "sha256": "f6f6abb840961be55afb535cb8703282e70d742537200e8c617ff4857dc472ff",
+      "bytes": 51840
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/parts/right/navicular.10d",
+      "sha256": "d9031dca8337a6d657e855c5273021ab6cc4805e83b48c255e354afc515cfdf5",
+      "bytes": 13056
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/parts/right/pitfl.10d",
+      "sha256": "ade3fb8ed76570c88e80d7637bebed28aa8e2cf66b311924a2a121ef10d07bd4",
+      "bytes": 10432
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/parts/right/posterior-subtalar-capsule.10d",
+      "sha256": "7173da62d540d4a6b2d9993b5a53f943b10d392af378928b1711899f44eab40c",
+      "bytes": 44352
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/parts/right/ptfl.10d",
+      "sha256": "0c088d431e4567cbcddfcc65669032b43cede2ae135cc371fd34496f33f57127",
+      "bytes": 10432
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/parts/right/spring-plantar-oblique.10d",
+      "sha256": "795de791b767749779e97b3dd2f82c7a2dac908ceed6873bfaf2c280230821cc",
+      "bytes": 10496
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/parts/right/spring-superomedial.10d",
+      "sha256": "aa9557c59f22497fe06cb7d2537a5e4f6596f1ebbecaa700f1b74b0f447e7a87",
+      "bytes": 10496
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/parts/right/talus.10d",
+      "sha256": "8223359152e26ed8b77e9db0bc1c9972987beddf58756d67c5bb323b68a69a99",
+      "bytes": 15680
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/parts/right/tibia.10d",
+      "sha256": "e34ff4056a405bf1003ff9b6e5eeb91ef7e7af0a3f656891d6dfc59e054c62dd",
+      "bytes": 15360
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/regions/left-mortise.10d",
+      "sha256": "ced476e57116f3a6f66f605609a51e3b0235b59327509d371e109892c3ae7046",
+      "bytes": 1470336
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/regions/left-mortise.sdfb",
+      "sha256": "5f1ddc4ee1166e1142f4831d966bf4788c641ad87727941a38b554353b0f24b9",
+      "bytes": 1450432
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/regions/left-posterior-subtalar.10d",
+      "sha256": "e8310c670e03419d7c739f3bb3eadbf20da5a621284d84b171d73556e797ff71",
+      "bytes": 800064
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/regions/left-posterior-subtalar.sdfb",
+      "sha256": "863890caeafe5fddc9a0b81d45b34c94705f77befc6d3d791121a34ef9410478",
+      "bytes": 754624
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/regions/left-syndesmotic-recess.10d",
+      "sha256": "51fa2c5b6aa6c9eaf5bc559824441f0c6c583e84ea67284ad433cd5be9d52df0",
+      "bytes": 713472
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/regions/left-syndesmotic-recess.sdfb",
+      "sha256": "a3ebb23095e6879d3271a27b221497f841e04ea6ee8d6500d65cfdd5b155d5a7",
+      "bytes": 693568
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/regions/right-mortise.10d",
+      "sha256": "c734d76e3f9597fcc1896cb34931656f553fe09dcd0ebc98776e04ba6aab9cf8",
+      "bytes": 1007232
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/regions/right-mortise.sdfb",
+      "sha256": "b8fce3be92e070e1c3e046edb7e42411e4106f326001e523103aa2d8e0013cc9",
+      "bytes": 987328
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/regions/right-posterior-subtalar.10d",
+      "sha256": "b957a3c0c63638222f4054a50ecdaafa3ae16172c11929b7dced47fcedc466df",
+      "bytes": 794368
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/regions/right-posterior-subtalar.sdfb",
+      "sha256": "57eda559b7d70878eadc81c9c8c48578f11f9155d0ca422732d2ed28d763c1ff",
+      "bytes": 748864
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/regions/right-syndesmotic-recess.10d",
+      "sha256": "146a524f6b314f9641ff012fbd8b61e616d0232dca2f0c63754adf2ac01d2bf1",
+      "bytes": 723840
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/regions/right-syndesmotic-recess.sdfb",
+      "sha256": "b51dcc1e2008888fcd1d849df7ca4a71a362a688d4060db3f0e11359bf2a9928",
+      "bytes": 703936
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/registered-cavity-proofs.json",
+      "sha256": "a5a8c60a9fe01bcefb77df03dd6c1b138fad59f0d2c9ea26c4d91897abb9f7ac",
+      "bytes": 233458
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/rights/authorship.n3",
+      "sha256": "9793f45c0bc4b67bb1c277f09abf2c65c7cf9c6d10fe4a7b52e13cdb3d11e834",
+      "bytes": 679
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/sections/left-axial-registered-distal-syndesmotic-recess.json",
+      "sha256": "5ab740ee3b5cad7b95ddc38bc6d62115173a00248a4e146a4e03a1035dd5fe83",
+      "bytes": 1491
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/sections/left-coronal-posterior-subtalar-capsule.json",
+      "sha256": "6fa3f32efec2786e65e2a594c47296e8b1514ac42434477daee8cfe05b4b5d92",
+      "bytes": 1490
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/sections/left-coronal-registered-tibiotalar-plafond.json",
+      "sha256": "e5263bf50317a3b3035c1cc70e16c96c91e078be54b844a8f3e85577da3917a5",
+      "bytes": 1489
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/sections/right-axial-registered-distal-syndesmotic-recess.json",
+      "sha256": "f010e93a3c3b1ea147274c4066f4aca1aee0b99242384588159c4f22f732c38d",
+      "bytes": 1491
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/sections/right-coronal-posterior-subtalar-capsule.json",
+      "sha256": "df51b546b9413562f89959d5dbe6efa94bae2bc8c2e750c1f4548e93ad78a316",
+      "bytes": 1493
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/sections/right-coronal-registered-tibiotalar-plafond.json",
+      "sha256": "2d7d407c0b72bc4a6f4c355b01d9cbef4c3a77b92ebafd45fc452362f0c6e09c",
+      "bytes": 1492
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/source/assembled_proof.py",
+      "sha256": "40b13db6418f213e65e5abd3552ce9221a9d8d906abf652eea1b0cc4226b10da",
+      "bytes": 5217
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/source/author.py",
+      "sha256": "70d02ba23fd177d6c942df23a27c573d2c7c050f7d2e5bf8be0efb312b289090",
+      "bytes": 11450
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/source/capsule_proof.py",
+      "sha256": "3fc2aa0cd38cbefd3ed31cf477afe97e34e4086b3d9568b408e7c8731feb4368",
+      "bytes": 10399
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/source/classify_geometry.py",
+      "sha256": "3b9f66df6836d918c4b2be4a1311e4239274c58c539c30155bfca91dbdcb7306",
+      "bytes": 1877
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/source/crossings.py",
+      "sha256": "b03b5010f91c06441f8d211bb60d3c309e8bb4522d5b70e968e336ecdb0b9abc",
+      "bytes": 5143
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/source/exact_controls.py",
+      "sha256": "b2be75776b7dc50709f11a6bb651e2e53c5448eb10cb49ea9e363f4cfea50464",
+      "bytes": 1323
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/source/fit-capsular-profile-h.json",
+      "sha256": "dacf33e8055e861bb13d922738327adace803deae3d0cf6718dd7ff254a0d4da",
+      "bytes": 1066838
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/source/fit_capsules_h.py",
+      "sha256": "cabce455178daf681f5dd9242b510545d6b8ca352ebccae2157f5afd87ba8733",
+      "bytes": 3870
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/source/geometry-connected.vibe",
+      "sha256": "0c59e63a2e9a15c3e88b2450ecec3d83dbe211da3b964475e037e61c087df4c1",
+      "bytes": 904430
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/source/hindfoot.py",
+      "sha256": "de469e6e22f71afa7e1aa7cad4af142cd71c64d421edb07bfdada99085ab300a",
+      "bytes": 5765
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/source/joints.py",
+      "sha256": "59777755f73a1c12078a05c76e6b401c7f23b9cacda267e90b0cee88bba08334",
+      "bytes": 9692
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/source/left-lateral-sinus-exposure.vibe",
+      "sha256": "b26857239eead0e678e1b7f62da5b68d662bfe3f1e40c0f28728e9c35972e5ae",
+      "bytes": 41058
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/source/left-mortise.vibe",
+      "sha256": "044e5919185439b6452f587b27adc1dd77d6c66fe6087b99f475fc1008c0b179",
+      "bytes": 29082
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/source/left-posterior-subtalar.vibe",
+      "sha256": "fd9cc4845c8a0d0de52fa767d8f007f2ea3601a11a93a0018f665f02a97164e9",
+      "bytes": 74485
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/source/left-syndesmotic-recess.vibe",
+      "sha256": "da5da652499bc1d9a7a7cddd529b7c68f95c9e8936e4d0dbacc9d8b9cb4b8151",
+      "bytes": 29425
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/source/motion_proof.py",
+      "sha256": "7a068b7fd0a61fbc0c2d2b565157bb28785ca6f0cf529760f5cd8d56f62011ee",
+      "bytes": 2468
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/source/native-exact-primary-controls.vibe",
+      "sha256": "e708031002ddfe652ec7f280e313a8a9f0550f1db5a7b0255c3f181711a9723e",
+      "bytes": 852
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/source/native_pipeline.py",
+      "sha256": "2bb1b3b41e7057dd02a7c033855a18ee09f762c7920e59208279e4d2ef143a44",
+      "bytes": 16714
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/source/open_proof.py",
+      "sha256": "7e38cc267f8826547916c237f551e8830610186b4539148e72077a47108bd4a1",
+      "bytes": 2396
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/source/physical.py",
+      "sha256": "36f1465b59e1066f567cac3b710fa5ccd0e82e10ee915699f86a5654f7dbac39",
+      "bytes": 10090
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/source/pose-dorsiflexion.vibe",
+      "sha256": "fecb70727726b05271467190de384c193b0062a241bd7ed758d55767fdbf080d",
+      "bytes": 160410
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/source/pose-inversion.vibe",
+      "sha256": "7fa3b6252def1cefd86e10f08d5d730b9b87db4bef70bc65f9811105f070d695",
+      "bytes": 148081
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/source/pose-neutral.vibe",
+      "sha256": "f0be5a1d051e6cfae0f925c2613ea22d9c47bff7b1ed10b081a28a5a77eefdd0",
+      "bytes": 146773
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/source/primary-connected.vibe",
+      "sha256": "2307a6941c19412e35f2a5da8c74cee1c9fbfb5553ecad405362ef299f43004a",
+      "bytes": 905112
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/source/raw-selected-candidates.jsonl",
+      "sha256": "a01c990f263ab930c520796a529cd307200ceaba97f0c6c1ee0c5ed8cad34fb0",
+      "bytes": 36133
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/source/raw_probe.mjs",
+      "sha256": "1d1a730ee2ed427ba3d7e0003b045c4b67ce5052f25c0d59339581693fcdf128",
+      "bytes": 3247
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/source/release.py",
+      "sha256": "0aa0439991d4f2b6d4a189bdd16305d9f8b719df08ba375f4850c33d513adf2f",
+      "bytes": 11696
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/source/renal_cap.py",
+      "sha256": "568ddf0b86d3284bf5493c69e9f561ca017a6cad7076d5d94c2c42610f141683",
+      "bytes": 6566
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/source/right-lateral-sinus-exposure.vibe",
+      "sha256": "822d44f264c8f09f8d77ce223327cee0e5d2bc65d154decbc824ec8651fa1890",
+      "bytes": 44537
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/source/right-mortise.vibe",
+      "sha256": "652c05395811529e6b07e02d63e8b08d08376307ecdbd011c7767446e8b248db",
+      "bytes": 32409
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/source/right-posterior-subtalar.vibe",
+      "sha256": "b1b706c55650514c0da109a73b36b015dd3e9f69046cbf70840f96e00e9593ca",
+      "bytes": 83386
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/source/right-syndesmotic-recess.vibe",
+      "sha256": "bdfe16720afca28a71599cfea120b4e10bb9cd66567f3cbd76ca106281a6ed3f",
+      "bytes": 30566
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/source/semantics.py",
+      "sha256": "e51cfae02bc390b9d3d7f3d37d38d7c7c99dfde851b46f2e971043f3c676373c",
+      "bytes": 10134
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/source-register.json",
+      "sha256": "63972a12671e66f90e85fbfad3b97f0572f71f3e46b6b0eb45c5bd8146e7b08e",
+      "bytes": 3554
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/spatial-rules.n3",
+      "sha256": "4fb856a67ce04d5d22f176c333671950ac9de58ba92141a3c9cbb541307c0423",
+      "bytes": 406
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/export/species.md",
+      "sha256": "d474eb396338bd96f3669d2478ee79ba3e41e3c41403d787d7623ad4bf5e1c0f",
+      "bytes": 837
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/female-bilateral-talocrural-mortise-subtalar-tibiofibular-syndesmosis-deltoid-lateral-collateral-and-plantar-calcaneonavicular-spring-ligaments-skl2.compile.log",
+      "sha256": "c530f7c9a24e7cf23dc2e2f909b66fa78f2ce42c39ddf2cae09bf54ca5a76ff5",
+      "bytes": 1251
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/female-bilateral-talocrural-mortise-subtalar-tibiofibular-syndesmosis-deltoid-lateral-collateral-and-plantar-calcaneonavicular-spring-ligaments-skl2.hmc",
+      "sha256": "cb0bba6d987a38c5d138d66a563568d62feab2292206b012261a957428d9fd82",
+      "bytes": 46578864
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/female-bilateral-talocrural-mortise-subtalar-tibiofibular-syndesmosis-deltoid-lateral-collateral-and-plantar-calcaneonavicular-spring-ligaments-skl2.html",
+      "sha256": "79621fab9b33d968bc286aa331f3e041dd1aa1e51775bbc7178b1f7d47319581",
+      "bytes": 28453780
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/female-bilateral-talocrural-mortise-subtalar-tibiofibular-syndesmosis-deltoid-lateral-collateral-and-plantar-calcaneonavicular-spring-ligaments-skl2.q42",
+      "sha256": "0a8e745b371ac5654fd566f285ef1329697422d3b9fa71bb6e27d69e221553b0",
+      "bytes": 10317
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/left-mortise-proof.json",
+      "sha256": "c380c72024e200d86644195edb283c8505ff1716d84ae9f649e5c4a6b4ad057c",
+      "bytes": 26861
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/left-posterior-subtalar-proof.json",
+      "sha256": "bbc7ae1695c4541f9f2e8b6ca5357c8e38fc1601c8a6f6c4af27750562a4db19",
+      "bytes": 35000
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/left-syndesmotic-recess-proof.json",
+      "sha256": "08cd728e59707649fa1dc24530a04c3427fc53192697b7591cedb9f102d1dce2",
+      "bytes": 16436
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/manifest.q42.yaml",
+      "sha256": "3acabcb70ac7e6a09d0f9ed5ba71684e165bc82ba106b8c1d9a27c35f2e40bda",
+      "bytes": 1539
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/native-model-validation.json",
+      "sha256": "b279f9b73ea503e6be56b6ea5a5f385bfc5cf07342f573b993bb58ff4d2f6fce",
+      "bytes": 3847
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/native-motion-proof.json",
+      "sha256": "3421c112887dc95202bea6851e1e730234fcb0ec26be43f5fe678550135c7f4c",
+      "bytes": 38881
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/native-open-lateral-sinus-evidence.json",
+      "sha256": "a4f3f3188bc4b44ed966d49c41be94d55b1b40f10d39660c1927adc36d06f79a",
+      "bytes": 12971
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/native-target-and-plane-qualification.json",
+      "sha256": "820c5a8ab1c3f5c66abe6b46f0b140f1acd5924e0a2af612eac63d5d6671c9cf",
+      "bytes": 26701
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/native-vault-readback.json",
+      "sha256": "cae211792afbac287cc5cf9842cbfa1f8c41decc8c2a54e3672649d6e69bb593",
+      "bytes": 43035
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/native-verify.json",
+      "sha256": "641af0162ca2567435970c9252dfa41cad28c79807b96bc66851967e675e958c",
+      "bytes": 8084
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/pack.log",
+      "sha256": "71dec2ecad3a3d5893b3a9a00e332edad7d7390f4b56c4775d06f894307dc2cc",
+      "bytes": 720
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/parameter-ledger.json",
+      "sha256": "a65649d6262660d5a94ecaf6dbebe77599dc092da41f38bb39e911e1eba22ebb",
+      "bytes": 5570
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/preview/front-view-assumed.png",
+      "sha256": "68256c9ace3608f06d392c12a2532b9d58dab0a8587e36e7a920ce23d9538324",
+      "bytes": 366546
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/preview/index.html",
+      "sha256": "9b71c8453200baba3e981d2fec82b0db041ba2e605534497a9a307dda065dc37",
+      "bytes": 1602361
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/preview/review-receipt.json",
+      "sha256": "15f39fa4ace146a07c3c6bc8369d183c348ebe634af9d9db406845f8dddf60f1",
+      "bytes": 4033
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/preview/side-view-assumed.png",
+      "sha256": "0ef824ccef14980f4fc4d1c33babbd9be92dee4bac8f7b23f38c4caaa99855ae",
+      "bytes": 339341
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/preview/three-quarter-view-assumed.png",
+      "sha256": "c7e7deab1249bc95dbc58c5ba940f9e2f6b76b13358d3c40ab754cf6e04d254e",
+      "bytes": 478424
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/preview.log",
+      "sha256": "38d83e6381622d68d5841fbfafb6b38fc3f05355d7fa9230d31fe606775ff915",
+      "bytes": 126
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/registered-cavity-proofs.json",
+      "sha256": "a5a8c60a9fe01bcefb77df03dd6c1b138fad59f0d2c9ea26c4d91897abb9f7ac",
+      "bytes": 233458
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/right-mortise-proof.json",
+      "sha256": "a64ab17d37d266eb93ce549dbdbb196b66662e3188376a680a40c91c217c14df",
+      "bytes": 26050
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/right-posterior-subtalar-proof.json",
+      "sha256": "cc96a2779169b222afdcc5fa6adb218aa6b1976b24aa429a9da9a35088d3749a",
+      "bytes": 33526
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/right-syndesmotic-recess-proof.json",
+      "sha256": "90d10b8f340d6253ae1727735b2ba93a03857adb1300bc3d447e04da9050ccbc",
+      "bytes": 16853
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/rights/authorship.n3",
+      "sha256": "9793f45c0bc4b67bb1c277f09abf2c65c7cf9c6d10fe4a7b52e13cdb3d11e834",
+      "bytes": 679
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/source-register.json",
+      "sha256": "63972a12671e66f90e85fbfad3b97f0572f71f3e46b6b0eb45c5bd8146e7b08e",
+      "bytes": 3554
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/spatial-rules.n3",
+      "sha256": "4fb856a67ce04d5d22f176c333671950ac9de58ba92141a3c9cbb541307c0423",
+      "bytes": 406
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/species.md",
+      "sha256": "d474eb396338bd96f3669d2478ee79ba3e41e3c41403d787d7623ad4bf5e1c0f",
+      "bytes": 837
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/strict/female-bilateral-talocrural-mortise-subtalar-tibiofibular-syndesmosis-deltoid-lateral-collateral-and-plantar-calcaneonavicular-spring-ligaments-skl2.hmc",
+      "sha256": "cb0bba6d987a38c5d138d66a563568d62feab2292206b012261a957428d9fd82",
+      "bytes": 46578864
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/strict-members.json",
+      "sha256": "b74f18fa283f563e739fb02dd3fd9754a62159240a2704d9d5ed1a1dea36b66c",
+      "bytes": 22567
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/strict.log",
+      "sha256": "1a8e81ef97a1e60bdc23db95a2ff39cf76991eb212298ded39152c3fb827401f",
+      "bytes": 486
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/canonical/target-review-inputs.json",
+      "sha256": "613b30d3b20b1996594028543a665fe2df5dfc0f1c65b673db7ab6ad3a275901",
+      "bytes": 41574
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/capsule_proof.py",
+      "sha256": "3fc2aa0cd38cbefd3ed31cf477afe97e34e4086b3d9568b408e7c8731feb4368",
+      "bytes": 10399
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/classify_geometry.py",
+      "sha256": "3b9f66df6836d918c4b2be4a1311e4239274c58c539c30155bfca91dbdcb7306",
+      "bytes": 1877
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/crossings.py",
+      "sha256": "b03b5010f91c06441f8d211bb60d3c309e8bb4522d5b70e968e336ecdb0b9abc",
+      "bytes": 5143
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/exact_controls.py",
+      "sha256": "b2be75776b7dc50709f11a6bb651e2e53c5448eb10cb49ea9e363f4cfea50464",
+      "bytes": 1323
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/fit-capsular-profile-h.json",
+      "sha256": "dacf33e8055e861bb13d922738327adace803deae3d0cf6718dd7ff254a0d4da",
+      "bytes": 1066838
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/fit_capsules_h.py",
+      "sha256": "cabce455178daf681f5dd9242b510545d6b8ca352ebccae2157f5afd87ba8733",
+      "bytes": 3870
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/freeze_native.py",
+      "sha256": "9b4553703b3a11c34af26c06af7992822bd63546e2ca39a13cf529f26f995549",
+      "bytes": 905
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/hindfoot.py",
+      "sha256": "de469e6e22f71afa7e1aa7cad4af142cd71c64d421edb07bfdada99085ab300a",
+      "bytes": 5765
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/joints.py",
+      "sha256": "59777755f73a1c12078a05c76e6b401c7f23b9cacda267e90b0cee88bba08334",
+      "bytes": 9692
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/motion_proof.py",
+      "sha256": "7a068b7fd0a61fbc0c2d2b565157bb28785ca6f0cf529760f5cd8d56f62011ee",
+      "bytes": 2468
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-a/left-subtalar/export/left-subtalar.10d",
+      "sha256": "4d9a1105e097694f4635b6c9810d55506fb8e9993ae6d699520c15072bff66f1",
+      "bytes": 249152
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-a/left-subtalar/export/left-subtalar.sdfb",
+      "sha256": "fe5f14a60b88a2209ae72fd22c7b7789dcc652ff22770a03a4b5a9421f319158",
+      "bytes": 216640
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-a/left-subtalar/export/sections/left-coronal-lateral-sinus-tarsi.json",
+      "sha256": "18ec6c64b7ac37554752ff3c26e309a5b3cc5d68b450e6008ef7021532e922ba",
+      "bytes": 1107
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-a/left-subtalar/export/sections/left-coronal-posterior-subtalar.json",
+      "sha256": "031f5589dd94d5419264862f5761ffd7d93f04c94268fb3d6cb7dfc2d172357e",
+      "bytes": 1107
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-a/left-subtalar/source.vibe",
+      "sha256": "b26857239eead0e678e1b7f62da5b68d662bfe3f1e40c0f28728e9c35972e5ae",
+      "bytes": 41058
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-a/right-subtalar/export/right-subtalar.10d",
+      "sha256": "7c69c84b86f1b55ce9d1f2d09616901f1846e9a61ecd1069fa6e20d8e01af3a4",
+      "bytes": 249984
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-a/right-subtalar/export/right-subtalar.sdfb",
+      "sha256": "e0bb10d850b48d0315e051fdf70021ecb5277b50dd75aca20b1186502a0d9d34",
+      "bytes": 216640
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-a/right-subtalar/export/sections/right-coronal-lateral-sinus-tarsi.json",
+      "sha256": "1ac40a943f67518aa6e71631fb28a07ec7fe9adbc3a85770cf61393df689034b",
+      "bytes": 1110
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-a/right-subtalar/export/sections/right-coronal-posterior-subtalar.json",
+      "sha256": "93805377d4c22e716322a69e9e2801f2c4dcbc4402127498669b2fd970ddc7f9",
+      "bytes": 1110
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-a/right-subtalar/source.vibe",
+      "sha256": "822d44f264c8f09f8d77ce223327cee0e5d2bc65d154decbc824ec8651fa1890",
+      "bytes": 44537
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-c/left-syndesmotic-recess-fitted/export/left-syndesmotic-recess.10d",
+      "sha256": "51fa2c5b6aa6c9eaf5bc559824441f0c6c583e84ea67284ad433cd5be9d52df0",
+      "bytes": 713472
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-c/left-syndesmotic-recess-fitted/export/left-syndesmotic-recess.sdfb",
+      "sha256": "a3ebb23095e6879d3271a27b221497f841e04ea6ee8d6500d65cfdd5b155d5a7",
+      "bytes": 693568
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-c/left-syndesmotic-recess-fitted/export/sections/left-axial-registered-distal-syndesmotic-recess.json",
+      "sha256": "5ab740ee3b5cad7b95ddc38bc6d62115173a00248a4e146a4e03a1035dd5fe83",
+      "bytes": 1491
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-c/left-syndesmotic-recess-fitted/source.vibe",
+      "sha256": "da5da652499bc1d9a7a7cddd529b7c68f95c9e8936e4d0dbacc9d8b9cb4b8151",
+      "bytes": 29425
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-c/right-mortise-fitted/export/right-mortise.10d",
+      "sha256": "c734d76e3f9597fcc1896cb34931656f553fe09dcd0ebc98776e04ba6aab9cf8",
+      "bytes": 1007232
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-c/right-mortise-fitted/export/right-mortise.sdfb",
+      "sha256": "b8fce3be92e070e1c3e046edb7e42411e4106f326001e523103aa2d8e0013cc9",
+      "bytes": 987328
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-c/right-mortise-fitted/export/sections/right-coronal-registered-tibiotalar-plafond.json",
+      "sha256": "2d7d407c0b72bc4a6f4c355b01d9cbef4c3a77b92ebafd45fc452362f0c6e09c",
+      "bytes": 1492
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-c/right-mortise-fitted/source.vibe",
+      "sha256": "652c05395811529e6b07e02d63e8b08d08376307ecdbd011c7767446e8b248db",
+      "bytes": 32409
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-c/right-syndesmotic-recess-fitted/export/right-syndesmotic-recess.10d",
+      "sha256": "146a524f6b314f9641ff012fbd8b61e616d0232dca2f0c63754adf2ac01d2bf1",
+      "bytes": 723840
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-c/right-syndesmotic-recess-fitted/export/right-syndesmotic-recess.sdfb",
+      "sha256": "b51dcc1e2008888fcd1d849df7ca4a71a362a688d4060db3f0e11359bf2a9928",
+      "bytes": 703936
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-c/right-syndesmotic-recess-fitted/export/sections/right-axial-registered-distal-syndesmotic-recess.json",
+      "sha256": "f010e93a3c3b1ea147274c4066f4aca1aee0b99242384588159c4f22f732c38d",
+      "bytes": 1491
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-c/right-syndesmotic-recess-fitted/source.vibe",
+      "sha256": "bdfe16720afca28a71599cfea120b4e10bb9cd66567f3cbd76ca106281a6ed3f",
+      "bytes": 30566
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-exact-primary-controls/export/axial-bilateral-syndesmosis-deltoid-atfl.json",
+      "sha256": "90d7633db8fc93514752f5c156ea086e6c82f15d2dea7a103b42fbecb7552fde",
+      "bytes": 1108
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-exact-primary-controls/export/coronal-bilateral-talocrural-subtalar-mortise.json",
+      "sha256": "b7e3703662b7cd8f854ac72061e09adac867307d8072c06fba465d0dc81507f1",
+      "bytes": 1107
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-exact-primary-controls/export/sagittal-tibiotalar-calcaneonavicular-spring.json",
+      "sha256": "2c6a89aaa4fa153b605abff42967bbe0c2618ba7a6b1687be5f91ee2782f2adf",
+      "bytes": 1109
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-exact-primary-controls/source.vibe",
+      "sha256": "e708031002ddfe652ec7f280e313a8a9f0550f1db5a7b0255c3f181711a9723e",
+      "bytes": 852
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/anatomy/bilateral-ankles.10d",
+      "sha256": "2f4a267fad89383b0054ff6e5fe43d72465f21f5cae43d09e889df9b5e7a6d8a",
+      "bytes": 430080
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/controls/axial-bilateral-syndesmosis-deltoid-atfl.10d",
+      "sha256": "e4dcb61e0868ab9393feebffd80cac5624e7c702d266f11bc6ba7b24c1cf58e3",
+      "bytes": 331904
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/controls/coronal-bilateral-talocrural-subtalar-mortise.10d",
+      "sha256": "40b631625f981a204f37a5a42bbdefb92e6153bb8e5e63107a0b03004ad2cd07",
+      "bytes": 236992
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/controls/sagittal-right-tibiotalar-calcaneonavicular-spring.10d",
+      "sha256": "065c559bf1774bc65d7383f748e5f6e5c652510da2bc9e54fc42453fe77a9cd4",
+      "bytes": 197376
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/controls/sagittal-tibiotalar-calcaneonavicular-spring.10d",
+      "sha256": "7514d8efaf44184733a2b6893aa4d7fe81e216b7f33e0e113e9cdc86c4ba5bea",
+      "bytes": 259904
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/parts/left/aitfl.10d",
+      "sha256": "1024ba1dd8afbd9d09f617e433c99b87169b7999c9ca2ecaab8b20c9ae5e234c",
+      "bytes": 10432
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/parts/left/atfl.10d",
+      "sha256": "ef9b78b3698d4a8c956f5612eb88fd056374f0cfb78b7a2f3dcec72d801f2d85",
+      "bytes": 10432
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/parts/left/calcaneus.10d",
+      "sha256": "71677e03b47be095d93561af8dce52a5ad260c3a47782e8a831da3fdbc67f58f",
+      "bytes": 21184
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/parts/left/cfl.10d",
+      "sha256": "62fabc388bbddd0e42811f864e46bed81776a8b750fd75429734525049c8df3f",
+      "bytes": 10432
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/parts/left/cuboid.10d",
+      "sha256": "b3c7a7348b71139486d746543fbf74642e6f9a1338237d73baeda9b95ff8541a",
+      "bytes": 12864
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/parts/left/deltoid-posterior-tibiotalar.10d",
+      "sha256": "287382d850edb73ea8012e5215044e33e5da1613b8ab0e1c497f7b991fd9f6a3",
+      "bytes": 10496
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/parts/left/deltoid-tibiocalcaneal.10d",
+      "sha256": "2f8d509e557532ad3d5fbb6eaf8d9ceaf62b2fc33cdbb045fa53222e9212d26b",
+      "bytes": 10496
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/parts/left/deltoid-tibionavicular.10d",
+      "sha256": "784ef24db54805799904dde489aa09fe3acb14fa61cfb95c45e4a2ffac92c34d",
+      "bytes": 10496
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/parts/left/fibula.10d",
+      "sha256": "98e7e182dedc2de6f149082eb8f72485210d4e9c20cdf8ce641c0293474a58fa",
+      "bytes": 13824
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/parts/left/interosseous-talocalcaneal.10d",
+      "sha256": "d8f9573126dfd011c40c44070edf09bc89140b8cba2126e3d87ffbd8b67f464b",
+      "bytes": 10496
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/parts/left/interosseous-tibiofibular.10d",
+      "sha256": "0482d48d9eabb57e0ba0a59010179ad5cd9355c1c442339ebe52c5fe9bad49c2",
+      "bytes": 10496
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/parts/left/mortise-connected-capsule.10d",
+      "sha256": "5515089e5258738c0d938d86f5a85e7a0b5670c89e232a2116088f461724d502",
+      "bytes": 51584
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/parts/left/navicular.10d",
+      "sha256": "eaa84756c98a5acf52705df72d5be079cc829e2da59af5f872ccbfb92b2c8aa9",
+      "bytes": 12544
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/parts/left/pitfl.10d",
+      "sha256": "3bad8e37430c8341e279b44704de20afd3899b14eae84ab74cf281536c4f698d",
+      "bytes": 10432
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/parts/left/posterior-subtalar-capsule.10d",
+      "sha256": "9df74471566348e216f38a6f3b12045f18965c575c970140c3fc5ae601269d3f",
+      "bytes": 44288
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/parts/left/ptfl.10d",
+      "sha256": "23002a93f76d75867498acce0ef94437e3fb9c612ee0515c19b4cee1b3c2063d",
+      "bytes": 10432
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/parts/left/spring-plantar-oblique.10d",
+      "sha256": "9fec9d55cd24cce098a9ab4c3ab6c6d3210e021a09b908f25fdbe47076c7ba69",
+      "bytes": 10496
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/parts/left/spring-superomedial.10d",
+      "sha256": "46353711cfb10efd7111e59f3987a15697394fc675c0b22ca702cc94f3c1a935",
+      "bytes": 10496
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/parts/left/talus.10d",
+      "sha256": "04a84015dacab2fbffbe9859743ecdf072e6b756b14345d6ad28ed2c8079edee",
+      "bytes": 15424
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/parts/left/tibia.10d",
+      "sha256": "ee01d1d34231923213483dac366f6e26164930aacfe796cfe0e4d08e11490908",
+      "bytes": 15360
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/parts/right/aitfl.10d",
+      "sha256": "3fade6b916a586ece2ac091632fe7186452a3b5c969909ca4474411e81bb0a0a",
+      "bytes": 10432
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/parts/right/atfl.10d",
+      "sha256": "9d8803eba6c65b1907c2db354fdd5d35c50ed8b647206c893b594290de3d36b8",
+      "bytes": 10432
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/parts/right/calcaneus.10d",
+      "sha256": "50b9f9ad800f96a2ca0063228146d61bf1d29a2f41ffe5c112736bce0545538e",
+      "bytes": 21440
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/parts/right/cfl.10d",
+      "sha256": "026b828f0b3b43e087785c89aca792ab0cb3e08100ffea8d76b6d32f67fa8981",
+      "bytes": 10432
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/parts/right/cuboid.10d",
+      "sha256": "2f9e449fe5b2bd88d4f90416c0ccd16ac0ff745709982c8b8f0c118da2c57b67",
+      "bytes": 12864
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/parts/right/deltoid-posterior-tibiotalar.10d",
+      "sha256": "bfd0c0d0c8ef12e6dcfdee5f2ae30b31adb3484cc89475cffaca07ad9b2716f9",
+      "bytes": 10560
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/parts/right/deltoid-tibiocalcaneal.10d",
+      "sha256": "d77cabe8db372a191789b96881f2b32baa7858b1203c7d057944448b3999c49e",
+      "bytes": 10496
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/parts/right/deltoid-tibionavicular.10d",
+      "sha256": "974ffb01c5a4ae4baffd8eec85925d8e515bc7e86892135160e3165a6eedc384",
+      "bytes": 10496
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/parts/right/fibula.10d",
+      "sha256": "e2c97709e25b9ab8f1d7fd0edbcc07f737733b0a90ec03495bd62aad4af61243",
+      "bytes": 13824
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/parts/right/interosseous-talocalcaneal.10d",
+      "sha256": "dc180c821c2f48d9eb733ae78d426fb4a705bdffce4b2a50c1f0179927559846",
+      "bytes": 10496
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/parts/right/interosseous-tibiofibular.10d",
+      "sha256": "b9df53467930ee1ef76f61d514b8fd78ea872ce1d6d260f39f70b1514ff6ed1c",
+      "bytes": 10496
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/parts/right/mortise-connected-capsule.10d",
+      "sha256": "f6f6abb840961be55afb535cb8703282e70d742537200e8c617ff4857dc472ff",
+      "bytes": 51840
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/parts/right/navicular.10d",
+      "sha256": "d9031dca8337a6d657e855c5273021ab6cc4805e83b48c255e354afc515cfdf5",
+      "bytes": 13056
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/parts/right/pitfl.10d",
+      "sha256": "ade3fb8ed76570c88e80d7637bebed28aa8e2cf66b311924a2a121ef10d07bd4",
+      "bytes": 10432
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/parts/right/posterior-subtalar-capsule.10d",
+      "sha256": "7173da62d540d4a6b2d9993b5a53f943b10d392af378928b1711899f44eab40c",
+      "bytes": 44352
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/parts/right/ptfl.10d",
+      "sha256": "0c088d431e4567cbcddfcc65669032b43cede2ae135cc371fd34496f33f57127",
+      "bytes": 10432
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/parts/right/spring-plantar-oblique.10d",
+      "sha256": "795de791b767749779e97b3dd2f82c7a2dac908ceed6873bfaf2c280230821cc",
+      "bytes": 10496
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/parts/right/spring-superomedial.10d",
+      "sha256": "aa9557c59f22497fe06cb7d2537a5e4f6596f1ebbecaa700f1b74b0f447e7a87",
+      "bytes": 10496
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/parts/right/talus.10d",
+      "sha256": "8223359152e26ed8b77e9db0bc1c9972987beddf58756d67c5bb323b68a69a99",
+      "bytes": 15680
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/export/parts/right/tibia.10d",
+      "sha256": "e34ff4056a405bf1003ff9b6e5eeb91ef7e7af0a3f656891d6dfc59e054c62dd",
+      "bytes": 15360
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-connected/source.vibe",
+      "sha256": "0c59e63a2e9a15c3e88b2450ecec3d83dbe211da3b964475e037e61c087df4c1",
+      "bytes": 904430
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/geometry-proof.json",
+      "sha256": "bdc75bbd764b12b1daa28320376500b0b6606699b8327da676d106b0c45122e9",
+      "bytes": 20375
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/left-posterior-subtalar-fitted/export/left-posterior-subtalar.10d",
+      "sha256": "e8310c670e03419d7c739f3bb3eadbf20da5a621284d84b171d73556e797ff71",
+      "bytes": 800064
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/left-posterior-subtalar-fitted/export/left-posterior-subtalar.sdfb",
+      "sha256": "863890caeafe5fddc9a0b81d45b34c94705f77befc6d3d791121a34ef9410478",
+      "bytes": 754624
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/left-posterior-subtalar-fitted/export/sections/left-coronal-posterior-subtalar-capsule.json",
+      "sha256": "6fa3f32efec2786e65e2a594c47296e8b1514ac42434477daee8cfe05b4b5d92",
+      "bytes": 1490
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/left-posterior-subtalar-fitted/source.vibe",
+      "sha256": "fd9cc4845c8a0d0de52fa767d8f007f2ea3601a11a93a0018f665f02a97164e9",
+      "bytes": 74485
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/primary-connected/source.vibe",
+      "sha256": "2307a6941c19412e35f2a5da8c74cee1c9fbfb5553ecad405362ef299f43004a",
+      "bytes": 905112
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/right-posterior-subtalar-fitted/export/right-posterior-subtalar.10d",
+      "sha256": "b957a3c0c63638222f4054a50ecdaafa3ae16172c11929b7dced47fcedc466df",
+      "bytes": 794368
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/right-posterior-subtalar-fitted/export/right-posterior-subtalar.sdfb",
+      "sha256": "57eda559b7d70878eadc81c9c8c48578f11f9155d0ca422732d2ed28d763c1ff",
+      "bytes": 748864
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/right-posterior-subtalar-fitted/export/sections/right-coronal-posterior-subtalar-capsule.json",
+      "sha256": "df51b546b9413562f89959d5dbe6efa94bae2bc8c2e750c1f4548e93ad78a316",
+      "bytes": 1493
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h/right-posterior-subtalar-fitted/source.vibe",
+      "sha256": "b1b706c55650514c0da109a73b36b015dd3e9f69046cbf70840f96e00e9593ca",
+      "bytes": 83386
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h-pad3/left-mortise-fitted/export/left-mortise.10d",
+      "sha256": "ced476e57116f3a6f66f605609a51e3b0235b59327509d371e109892c3ae7046",
+      "bytes": 1470336
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h-pad3/left-mortise-fitted/export/left-mortise.sdfb",
+      "sha256": "5f1ddc4ee1166e1142f4831d966bf4788c641ad87727941a38b554353b0f24b9",
+      "bytes": 1450432
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h-pad3/left-mortise-fitted/export/sections/left-coronal-registered-tibiotalar-plafond.json",
+      "sha256": "e5263bf50317a3b3035c1cc70e16c96c91e078be54b844a8f3e85577da3917a5",
+      "bytes": 1489
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-h-pad3/left-mortise-fitted/source.vibe",
+      "sha256": "044e5919185439b6452f587b27adc1dd77d6c66fe6087b99f475fc1008c0b179",
+      "bytes": 29082
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-motion/pose-dorsiflexion/export/pose-dorsiflexion.10d",
+      "sha256": "cc6348d516787742412af6361e9afd967278b6726b5f48418fe468560890cb87",
+      "bytes": 96256
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-motion/pose-dorsiflexion/source.vibe",
+      "sha256": "fecb70727726b05271467190de384c193b0062a241bd7ed758d55767fdbf080d",
+      "bytes": 160410
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-motion/pose-inversion/export/pose-inversion.10d",
+      "sha256": "39c22eb7573f24fa8b5ab4ee2f4ac7ce4b98cb24e30cf71aca875b53881707a8",
+      "bytes": 92480
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-motion/pose-inversion/source.vibe",
+      "sha256": "7fa3b6252def1cefd86e10f08d5d730b9b87db4bef70bc65f9811105f070d695",
+      "bytes": 148081
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-motion/pose-neutral/export/pose-neutral.10d",
+      "sha256": "6d3c25b284cd529225c00caa68a1f36b9278acdd3f5f117aa7371e113dadd7cb",
+      "bytes": 96256
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native-motion/pose-neutral/source.vibe",
+      "sha256": "f0be5a1d051e6cfae0f925c2613ea22d9c47bff7b1ed10b081a28a5a77eefdd0",
+      "bytes": 146773
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/native_pipeline.py",
+      "sha256": "2bb1b3b41e7057dd02a7c033855a18ee09f762c7920e59208279e4d2ef143a44",
+      "bytes": 16714
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/open_proof.py",
+      "sha256": "7e38cc267f8826547916c237f551e8830610186b4539148e72077a47108bd4a1",
+      "bytes": 2396
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/physical.py",
+      "sha256": "36f1465b59e1066f567cac3b710fa5ccd0e82e10ee915699f86a5654f7dbac39",
+      "bytes": 10090
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/qualify_final.py",
+      "sha256": "723dedb6568c515587f8bdf12b49a34da092c9deef4b9aace40c4a8b560f724d",
+      "bytes": 1859
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/raw-selected-candidates.jsonl",
+      "sha256": "a01c990f263ab930c520796a529cd307200ceaba97f0c6c1ee0c5ed8cad34fb0",
+      "bytes": 36133
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/raw_probe.mjs",
+      "sha256": "1d1a730ee2ed427ba3d7e0003b045c4b67ce5052f25c0d59339581693fcdf128",
+      "bytes": 3247
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/release.py",
+      "sha256": "0aa0439991d4f2b6d4a189bdd16305d9f8b719df08ba375f4850c33d513adf2f",
+      "bytes": 11696
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/renal_cap.py",
+      "sha256": "568ddf0b86d3284bf5493c69e9f561ca017a6cad7076d5d94c2c42610f141683",
+      "bytes": 6566
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/history/before-ontology-repair/selection.json",
+      "sha256": "de9d0349c9c08485c0a468d4d064a7c9ee58fba2de34be35adaee05d2674a834",
+      "bytes": 7307
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/canonical-pack.vibe",
+      "sha256": "6e750af9058ce043f4cbed78f6409b2c532322d8368c7d8acdd6c25a7ecb73af",
+      "bytes": 10591
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/element.compile.log",
+      "sha256": "21757d7162c74f68c0f57994842d964c38a904bd4047f5774637b00ad32555d0",
+      "bytes": 853
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/element.n3",
+      "sha256": "66767d1b490b9a1696076df81d41211bf7141f80aa596158857fe37fe8821393",
+      "bytes": 89862
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/element.q42",
+      "sha256": "b52ef357aa69401bbb28a75bba91f6320881787940d6b466fb88f4103dfc1541",
+      "bytes": 12848
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/element.shacl.ttl",
+      "sha256": "a893fb75784f5e155b5dd1944ee1ddea63fad6e1e677e10bf70dc825d6c28308",
+      "bytes": 825
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/element.shex",
+      "sha256": "689c2303f9cb5eba588f62e0c5228355969ec6b6771858201f9d91c28654e4a1",
+      "bytes": 386
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/anatomy/bilateral-ankles.10d",
+      "sha256": "2f4a267fad89383b0054ff6e5fe43d72465f21f5cae43d09e889df9b5e7a6d8a",
+      "bytes": 430080
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/assembled-native-anatomy-proof.json",
+      "sha256": "c1f3108f5c4a485b9719489ca1b90dc93e00a0f592669b793bb12bef23b97b53",
+      "bytes": 120131
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/controls/axial-bilateral-syndesmosis-deltoid-atfl.10d",
+      "sha256": "e4dcb61e0868ab9393feebffd80cac5624e7c702d266f11bc6ba7b24c1cf58e3",
+      "bytes": 331904
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/controls/coronal-bilateral-talocrural-subtalar-mortise.10d",
+      "sha256": "40b631625f981a204f37a5a42bbdefb92e6153bb8e5e63107a0b03004ad2cd07",
+      "bytes": 236992
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/controls/sagittal-right-tibiotalar-calcaneonavicular-spring.10d",
+      "sha256": "065c559bf1774bc65d7383f748e5f6e5c652510da2bc9e54fc42453fe77a9cd4",
+      "bytes": 197376
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/controls/sagittal-tibiotalar-calcaneonavicular-spring.10d",
+      "sha256": "7514d8efaf44184733a2b6893aa4d7fe81e216b7f33e0e113e9cdc86c4ba5bea",
+      "bytes": 259904
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/element.n3",
+      "sha256": "66767d1b490b9a1696076df81d41211bf7141f80aa596158857fe37fe8821393",
+      "bytes": 89862
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/element.q42",
+      "sha256": "b52ef357aa69401bbb28a75bba91f6320881787940d6b466fb88f4103dfc1541",
+      "bytes": 12848
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/element.shacl.ttl",
+      "sha256": "a893fb75784f5e155b5dd1944ee1ddea63fad6e1e677e10bf70dc825d6c28308",
+      "bytes": 825
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/element.shex",
+      "sha256": "689c2303f9cb5eba588f62e0c5228355969ec6b6771858201f9d91c28654e4a1",
+      "bytes": 386
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/evidence/native-connected-components.json",
+      "sha256": "bdc75bbd764b12b1daa28320376500b0b6606699b8327da676d106b0c45122e9",
+      "bytes": 20375
+    },
+    {
+      "path": "\\\\?\\C:\\github\\synth\\production\\anatomy-wave79\\limb-ankle-joints-bilateral-r3\\semantic-repair\\export\\female-bilateral-talocrural-mortise-subtalar-tibiofibular-syndesmosis-deltoid-lateral-collateral-and-plantar-calcaneonavicular-spring-ligaments-skl2.10d",
+      "sha256": "2a12c12fca082cc32a02cea40249d0946447f66161f8a6ccafb1466a56bdf686",
+      "bytes": 719680
+    },
+    {
+      "path": "\\\\?\\C:\\github\\synth\\production\\anatomy-wave79\\limb-ankle-joints-bilateral-r3\\semantic-repair\\export\\female-bilateral-talocrural-mortise-subtalar-tibiofibular-syndesmosis-deltoid-lateral-collateral-and-plantar-calcaneonavicular-spring-ligaments-skl2.q42",
+      "sha256": "f85309671f25dbd99d98480a85a67a6b31ba243e0fd799c6c2bbfe154f0aea0a",
+      "bytes": 12848
+    },
+    {
+      "path": "\\\\?\\C:\\github\\synth\\production\\anatomy-wave79\\limb-ankle-joints-bilateral-r3\\semantic-repair\\export\\female-bilateral-talocrural-mortise-subtalar-tibiofibular-syndesmosis-deltoid-lateral-collateral-and-plantar-calcaneonavicular-spring-ligaments-skl2.sdfb",
+      "sha256": "8b579502e3b86832674e7dc2aa5bd8e94a893c6dbf153213653ef284cf9cb75a",
+      "bytes": 267328
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/historical-regional/right-ankle-bundle.hmc",
+      "sha256": "c0cc6d7c3a00680186ec87eb562f11c5b579322685cf3ad5b045ae6d59bdd8c3",
+      "bytes": 2548441
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/historical-regional/right-ankle-elementVault.q42",
+      "sha256": "99b403e087e1ba2b3b157329c428635fcfccfe190b5e82c96a2c5e4996c6adff",
+      "bytes": 14200
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/historical-regional/right-ankle-field.sdfb",
+      "sha256": "abb2d201a943d67f028d6b86098f9480c86d1057e7223672261e6132fdfcc59c",
+      "bytes": 277696
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/historical-regional/right-ankle-leaf.10d",
+      "sha256": "2f1b5987648fa996905361017b5075596b5dd43992c7b598d7f93d46a8f2f27a",
+      "bytes": 440128
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/historical-regional/right-ankle-structureVault.q42",
+      "sha256": "de1eb8af9149ef64631da491320ccab12f0a96a673e38b8d79a7a7345c831e18",
+      "bytes": 14200
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/history/lateral-sinus-exposure/left/left-coronal-lateral-sinus-tarsi.json",
+      "sha256": "18ec6c64b7ac37554752ff3c26e309a5b3cc5d68b450e6008ef7021532e922ba",
+      "bytes": 1107
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/history/lateral-sinus-exposure/left/left-coronal-posterior-subtalar.json",
+      "sha256": "031f5589dd94d5419264862f5761ffd7d93f04c94268fb3d6cb7dfc2d172357e",
+      "bytes": 1107
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/history/lateral-sinus-exposure/left/left-subtalar.10d",
+      "sha256": "4d9a1105e097694f4635b6c9810d55506fb8e9993ae6d699520c15072bff66f1",
+      "bytes": 249152
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/history/lateral-sinus-exposure/left/left-subtalar.sdfb",
+      "sha256": "fe5f14a60b88a2209ae72fd22c7b7789dcc652ff22770a03a4b5a9421f319158",
+      "bytes": 216640
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/history/lateral-sinus-exposure/right/right-coronal-lateral-sinus-tarsi.json",
+      "sha256": "1ac40a943f67518aa6e71631fb28a07ec7fe9adbc3a85770cf61393df689034b",
+      "bytes": 1110
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/history/lateral-sinus-exposure/right/right-coronal-posterior-subtalar.json",
+      "sha256": "93805377d4c22e716322a69e9e2801f2c4dcbc4402127498669b2fd970ddc7f9",
+      "bytes": 1110
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/history/lateral-sinus-exposure/right/right-subtalar.10d",
+      "sha256": "7c69c84b86f1b55ce9d1f2d09616901f1846e9a61ecd1069fa6e20d8e01af3a4",
+      "bytes": 249984
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/history/lateral-sinus-exposure/right/right-subtalar.sdfb",
+      "sha256": "e0bb10d850b48d0315e051fdf70021ecb5277b50dd75aca20b1186502a0d9d34",
+      "bytes": 216640
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/history/unscored-exact-primary/axial-bilateral-syndesmosis-deltoid-atfl.json",
+      "sha256": "90d7633db8fc93514752f5c156ea086e6c82f15d2dea7a103b42fbecb7552fde",
+      "bytes": 1108
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/history/unscored-exact-primary/coronal-bilateral-talocrural-subtalar-mortise.json",
+      "sha256": "b7e3703662b7cd8f854ac72061e09adac867307d8072c06fba465d0dc81507f1",
+      "bytes": 1107
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/history/unscored-exact-primary/sagittal-tibiotalar-calcaneonavicular-spring.json",
+      "sha256": "2c6a89aaa4fa153b605abff42967bbe0c2618ba7a6b1687be5f91ee2782f2adf",
+      "bytes": 1109
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/manifest.q42.yaml",
+      "sha256": "3acabcb70ac7e6a09d0f9ed5ba71684e165bc82ba106b8c1d9a27c35f2e40bda",
+      "bytes": 1539
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/motion/pose-dorsiflexion.10d",
+      "sha256": "cc6348d516787742412af6361e9afd967278b6726b5f48418fe468560890cb87",
+      "bytes": 96256
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/motion/pose-inversion.10d",
+      "sha256": "39c22eb7573f24fa8b5ab4ee2f4ac7ce4b98cb24e30cf71aca875b53881707a8",
+      "bytes": 92480
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/motion/pose-neutral.10d",
+      "sha256": "6d3c25b284cd529225c00caa68a1f36b9278acdd3f5f117aa7371e113dadd7cb",
+      "bytes": 96256
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/native-motion-proof.json",
+      "sha256": "3421c112887dc95202bea6851e1e730234fcb0ec26be43f5fe678550135c7f4c",
+      "bytes": 38881
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/native-vault-readback.json",
+      "sha256": "5cc0544ef3e4621aa9579a5e6b9fc365cb5417e8e4edc57f71224bd72289817a",
+      "bytes": 65146
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/parts/left/aitfl.10d",
+      "sha256": "1024ba1dd8afbd9d09f617e433c99b87169b7999c9ca2ecaab8b20c9ae5e234c",
+      "bytes": 10432
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/parts/left/atfl.10d",
+      "sha256": "ef9b78b3698d4a8c956f5612eb88fd056374f0cfb78b7a2f3dcec72d801f2d85",
+      "bytes": 10432
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/parts/left/calcaneus.10d",
+      "sha256": "71677e03b47be095d93561af8dce52a5ad260c3a47782e8a831da3fdbc67f58f",
+      "bytes": 21184
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/parts/left/cfl.10d",
+      "sha256": "62fabc388bbddd0e42811f864e46bed81776a8b750fd75429734525049c8df3f",
+      "bytes": 10432
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/parts/left/cuboid.10d",
+      "sha256": "b3c7a7348b71139486d746543fbf74642e6f9a1338237d73baeda9b95ff8541a",
+      "bytes": 12864
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/parts/left/deltoid-posterior-tibiotalar.10d",
+      "sha256": "287382d850edb73ea8012e5215044e33e5da1613b8ab0e1c497f7b991fd9f6a3",
+      "bytes": 10496
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/parts/left/deltoid-tibiocalcaneal.10d",
+      "sha256": "2f8d509e557532ad3d5fbb6eaf8d9ceaf62b2fc33cdbb045fa53222e9212d26b",
+      "bytes": 10496
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/parts/left/deltoid-tibionavicular.10d",
+      "sha256": "784ef24db54805799904dde489aa09fe3acb14fa61cfb95c45e4a2ffac92c34d",
+      "bytes": 10496
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/parts/left/fibula.10d",
+      "sha256": "98e7e182dedc2de6f149082eb8f72485210d4e9c20cdf8ce641c0293474a58fa",
+      "bytes": 13824
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/parts/left/interosseous-talocalcaneal.10d",
+      "sha256": "d8f9573126dfd011c40c44070edf09bc89140b8cba2126e3d87ffbd8b67f464b",
+      "bytes": 10496
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/parts/left/interosseous-tibiofibular.10d",
+      "sha256": "0482d48d9eabb57e0ba0a59010179ad5cd9355c1c442339ebe52c5fe9bad49c2",
+      "bytes": 10496
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/parts/left/mortise-connected-capsule.10d",
+      "sha256": "5515089e5258738c0d938d86f5a85e7a0b5670c89e232a2116088f461724d502",
+      "bytes": 51584
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/parts/left/navicular.10d",
+      "sha256": "eaa84756c98a5acf52705df72d5be079cc829e2da59af5f872ccbfb92b2c8aa9",
+      "bytes": 12544
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/parts/left/pitfl.10d",
+      "sha256": "3bad8e37430c8341e279b44704de20afd3899b14eae84ab74cf281536c4f698d",
+      "bytes": 10432
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/parts/left/posterior-subtalar-capsule.10d",
+      "sha256": "9df74471566348e216f38a6f3b12045f18965c575c970140c3fc5ae601269d3f",
+      "bytes": 44288
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/parts/left/ptfl.10d",
+      "sha256": "23002a93f76d75867498acce0ef94437e3fb9c612ee0515c19b4cee1b3c2063d",
+      "bytes": 10432
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/parts/left/spring-plantar-oblique.10d",
+      "sha256": "9fec9d55cd24cce098a9ab4c3ab6c6d3210e021a09b908f25fdbe47076c7ba69",
+      "bytes": 10496
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/parts/left/spring-superomedial.10d",
+      "sha256": "46353711cfb10efd7111e59f3987a15697394fc675c0b22ca702cc94f3c1a935",
+      "bytes": 10496
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/parts/left/talus.10d",
+      "sha256": "04a84015dacab2fbffbe9859743ecdf072e6b756b14345d6ad28ed2c8079edee",
+      "bytes": 15424
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/parts/left/tibia.10d",
+      "sha256": "ee01d1d34231923213483dac366f6e26164930aacfe796cfe0e4d08e11490908",
+      "bytes": 15360
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/parts/right/aitfl.10d",
+      "sha256": "3fade6b916a586ece2ac091632fe7186452a3b5c969909ca4474411e81bb0a0a",
+      "bytes": 10432
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/parts/right/atfl.10d",
+      "sha256": "9d8803eba6c65b1907c2db354fdd5d35c50ed8b647206c893b594290de3d36b8",
+      "bytes": 10432
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/parts/right/calcaneus.10d",
+      "sha256": "50b9f9ad800f96a2ca0063228146d61bf1d29a2f41ffe5c112736bce0545538e",
+      "bytes": 21440
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/parts/right/cfl.10d",
+      "sha256": "026b828f0b3b43e087785c89aca792ab0cb3e08100ffea8d76b6d32f67fa8981",
+      "bytes": 10432
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/parts/right/cuboid.10d",
+      "sha256": "2f9e449fe5b2bd88d4f90416c0ccd16ac0ff745709982c8b8f0c118da2c57b67",
+      "bytes": 12864
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/parts/right/deltoid-posterior-tibiotalar.10d",
+      "sha256": "bfd0c0d0c8ef12e6dcfdee5f2ae30b31adb3484cc89475cffaca07ad9b2716f9",
+      "bytes": 10560
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/parts/right/deltoid-tibiocalcaneal.10d",
+      "sha256": "d77cabe8db372a191789b96881f2b32baa7858b1203c7d057944448b3999c49e",
+      "bytes": 10496
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/parts/right/deltoid-tibionavicular.10d",
+      "sha256": "974ffb01c5a4ae4baffd8eec85925d8e515bc7e86892135160e3165a6eedc384",
+      "bytes": 10496
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/parts/right/fibula.10d",
+      "sha256": "e2c97709e25b9ab8f1d7fd0edbcc07f737733b0a90ec03495bd62aad4af61243",
+      "bytes": 13824
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/parts/right/interosseous-talocalcaneal.10d",
+      "sha256": "dc180c821c2f48d9eb733ae78d426fb4a705bdffce4b2a50c1f0179927559846",
+      "bytes": 10496
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/parts/right/interosseous-tibiofibular.10d",
+      "sha256": "b9df53467930ee1ef76f61d514b8fd78ea872ce1d6d260f39f70b1514ff6ed1c",
+      "bytes": 10496
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/parts/right/mortise-connected-capsule.10d",
+      "sha256": "f6f6abb840961be55afb535cb8703282e70d742537200e8c617ff4857dc472ff",
+      "bytes": 51840
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/parts/right/navicular.10d",
+      "sha256": "d9031dca8337a6d657e855c5273021ab6cc4805e83b48c255e354afc515cfdf5",
+      "bytes": 13056
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/parts/right/pitfl.10d",
+      "sha256": "ade3fb8ed76570c88e80d7637bebed28aa8e2cf66b311924a2a121ef10d07bd4",
+      "bytes": 10432
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/parts/right/posterior-subtalar-capsule.10d",
+      "sha256": "7173da62d540d4a6b2d9993b5a53f943b10d392af378928b1711899f44eab40c",
+      "bytes": 44352
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/parts/right/ptfl.10d",
+      "sha256": "0c088d431e4567cbcddfcc65669032b43cede2ae135cc371fd34496f33f57127",
+      "bytes": 10432
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/parts/right/spring-plantar-oblique.10d",
+      "sha256": "795de791b767749779e97b3dd2f82c7a2dac908ceed6873bfaf2c280230821cc",
+      "bytes": 10496
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/parts/right/spring-superomedial.10d",
+      "sha256": "aa9557c59f22497fe06cb7d2537a5e4f6596f1ebbecaa700f1b74b0f447e7a87",
+      "bytes": 10496
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/parts/right/talus.10d",
+      "sha256": "8223359152e26ed8b77e9db0bc1c9972987beddf58756d67c5bb323b68a69a99",
+      "bytes": 15680
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/parts/right/tibia.10d",
+      "sha256": "e34ff4056a405bf1003ff9b6e5eeb91ef7e7af0a3f656891d6dfc59e054c62dd",
+      "bytes": 15360
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/regions/left-mortise.10d",
+      "sha256": "ced476e57116f3a6f66f605609a51e3b0235b59327509d371e109892c3ae7046",
+      "bytes": 1470336
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/regions/left-mortise.sdfb",
+      "sha256": "5f1ddc4ee1166e1142f4831d966bf4788c641ad87727941a38b554353b0f24b9",
+      "bytes": 1450432
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/regions/left-posterior-subtalar.10d",
+      "sha256": "e8310c670e03419d7c739f3bb3eadbf20da5a621284d84b171d73556e797ff71",
+      "bytes": 800064
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/regions/left-posterior-subtalar.sdfb",
+      "sha256": "863890caeafe5fddc9a0b81d45b34c94705f77befc6d3d791121a34ef9410478",
+      "bytes": 754624
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/regions/left-syndesmotic-recess.10d",
+      "sha256": "51fa2c5b6aa6c9eaf5bc559824441f0c6c583e84ea67284ad433cd5be9d52df0",
+      "bytes": 713472
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/regions/left-syndesmotic-recess.sdfb",
+      "sha256": "a3ebb23095e6879d3271a27b221497f841e04ea6ee8d6500d65cfdd5b155d5a7",
+      "bytes": 693568
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/regions/right-mortise.10d",
+      "sha256": "c734d76e3f9597fcc1896cb34931656f553fe09dcd0ebc98776e04ba6aab9cf8",
+      "bytes": 1007232
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/regions/right-mortise.sdfb",
+      "sha256": "b8fce3be92e070e1c3e046edb7e42411e4106f326001e523103aa2d8e0013cc9",
+      "bytes": 987328
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/regions/right-posterior-subtalar.10d",
+      "sha256": "b957a3c0c63638222f4054a50ecdaafa3ae16172c11929b7dced47fcedc466df",
+      "bytes": 794368
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/regions/right-posterior-subtalar.sdfb",
+      "sha256": "57eda559b7d70878eadc81c9c8c48578f11f9155d0ca422732d2ed28d763c1ff",
+      "bytes": 748864
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/regions/right-syndesmotic-recess.10d",
+      "sha256": "146a524f6b314f9641ff012fbd8b61e616d0232dca2f0c63754adf2ac01d2bf1",
+      "bytes": 723840
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/regions/right-syndesmotic-recess.sdfb",
+      "sha256": "b51dcc1e2008888fcd1d849df7ca4a71a362a688d4060db3f0e11359bf2a9928",
+      "bytes": 703936
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/registered-cavity-proofs.json",
+      "sha256": "a5a8c60a9fe01bcefb77df03dd6c1b138fad59f0d2c9ea26c4d91897abb9f7ac",
+      "bytes": 233458
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/rights/authorship.n3",
+      "sha256": "9793f45c0bc4b67bb1c277f09abf2c65c7cf9c6d10fe4a7b52e13cdb3d11e834",
+      "bytes": 679
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/sections/left-axial-registered-distal-syndesmotic-recess.json",
+      "sha256": "5ab740ee3b5cad7b95ddc38bc6d62115173a00248a4e146a4e03a1035dd5fe83",
+      "bytes": 1491
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/sections/left-coronal-posterior-subtalar-capsule.json",
+      "sha256": "6fa3f32efec2786e65e2a594c47296e8b1514ac42434477daee8cfe05b4b5d92",
+      "bytes": 1490
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/sections/left-coronal-registered-tibiotalar-plafond.json",
+      "sha256": "e5263bf50317a3b3035c1cc70e16c96c91e078be54b844a8f3e85577da3917a5",
+      "bytes": 1489
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/sections/right-axial-registered-distal-syndesmotic-recess.json",
+      "sha256": "f010e93a3c3b1ea147274c4066f4aca1aee0b99242384588159c4f22f732c38d",
+      "bytes": 1491
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/sections/right-coronal-posterior-subtalar-capsule.json",
+      "sha256": "df51b546b9413562f89959d5dbe6efa94bae2bc8c2e750c1f4548e93ad78a316",
+      "bytes": 1493
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/sections/right-coronal-registered-tibiotalar-plafond.json",
+      "sha256": "2d7d407c0b72bc4a6f4c355b01d9cbef4c3a77b92ebafd45fc452362f0c6e09c",
+      "bytes": 1492
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/source/assembled_proof.py",
+      "sha256": "40b13db6418f213e65e5abd3552ce9221a9d8d906abf652eea1b0cc4226b10da",
+      "bytes": 5217
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/source/author.py",
+      "sha256": "70d02ba23fd177d6c942df23a27c573d2c7c050f7d2e5bf8be0efb312b289090",
+      "bytes": 11450
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/source/capsule_proof.py",
+      "sha256": "3fc2aa0cd38cbefd3ed31cf477afe97e34e4086b3d9568b408e7c8731feb4368",
+      "bytes": 10399
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/source/classify_geometry.py",
+      "sha256": "3b9f66df6836d918c4b2be4a1311e4239274c58c539c30155bfca91dbdcb7306",
+      "bytes": 1877
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/source/crossings.py",
+      "sha256": "b03b5010f91c06441f8d211bb60d3c309e8bb4522d5b70e968e336ecdb0b9abc",
+      "bytes": 5143
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/source/exact_controls.py",
+      "sha256": "b2be75776b7dc50709f11a6bb651e2e53c5448eb10cb49ea9e363f4cfea50464",
+      "bytes": 1323
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/source/fit-capsular-profile-h.json",
+      "sha256": "dacf33e8055e861bb13d922738327adace803deae3d0cf6718dd7ff254a0d4da",
+      "bytes": 1066838
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/source/fit_capsules_h.py",
+      "sha256": "cabce455178daf681f5dd9242b510545d6b8ca352ebccae2157f5afd87ba8733",
+      "bytes": 3870
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/source/geometry-connected.vibe",
+      "sha256": "0c59e63a2e9a15c3e88b2450ecec3d83dbe211da3b964475e037e61c087df4c1",
+      "bytes": 904430
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/source/hindfoot.py",
+      "sha256": "de469e6e22f71afa7e1aa7cad4af142cd71c64d421edb07bfdada99085ab300a",
+      "bytes": 5765
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/source/joints.py",
+      "sha256": "59777755f73a1c12078a05c76e6b401c7f23b9cacda267e90b0cee88bba08334",
+      "bytes": 9692
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/source/left-lateral-sinus-exposure.vibe",
+      "sha256": "b26857239eead0e678e1b7f62da5b68d662bfe3f1e40c0f28728e9c35972e5ae",
+      "bytes": 41058
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/source/left-mortise.vibe",
+      "sha256": "044e5919185439b6452f587b27adc1dd77d6c66fe6087b99f475fc1008c0b179",
+      "bytes": 29082
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/source/left-posterior-subtalar.vibe",
+      "sha256": "fd9cc4845c8a0d0de52fa767d8f007f2ea3601a11a93a0018f665f02a97164e9",
+      "bytes": 74485
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/source/left-syndesmotic-recess.vibe",
+      "sha256": "da5da652499bc1d9a7a7cddd529b7c68f95c9e8936e4d0dbacc9d8b9cb4b8151",
+      "bytes": 29425
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/source/motion_proof.py",
+      "sha256": "7a068b7fd0a61fbc0c2d2b565157bb28785ca6f0cf529760f5cd8d56f62011ee",
+      "bytes": 2468
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/source/native-exact-primary-controls.vibe",
+      "sha256": "e708031002ddfe652ec7f280e313a8a9f0550f1db5a7b0255c3f181711a9723e",
+      "bytes": 852
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/source/native_pipeline.py",
+      "sha256": "2bb1b3b41e7057dd02a7c033855a18ee09f762c7920e59208279e4d2ef143a44",
+      "bytes": 16714
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/source/open_proof.py",
+      "sha256": "7e38cc267f8826547916c237f551e8830610186b4539148e72077a47108bd4a1",
+      "bytes": 2396
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/source/physical.py",
+      "sha256": "36f1465b59e1066f567cac3b710fa5ccd0e82e10ee915699f86a5654f7dbac39",
+      "bytes": 10090
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/source/pose-dorsiflexion.vibe",
+      "sha256": "fecb70727726b05271467190de384c193b0062a241bd7ed758d55767fdbf080d",
+      "bytes": 160410
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/source/pose-inversion.vibe",
+      "sha256": "7fa3b6252def1cefd86e10f08d5d730b9b87db4bef70bc65f9811105f070d695",
+      "bytes": 148081
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/source/pose-neutral.vibe",
+      "sha256": "f0be5a1d051e6cfae0f925c2613ea22d9c47bff7b1ed10b081a28a5a77eefdd0",
+      "bytes": 146773
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/source/primary-connected.vibe",
+      "sha256": "2307a6941c19412e35f2a5da8c74cee1c9fbfb5553ecad405362ef299f43004a",
+      "bytes": 905112
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/source/raw-selected-candidates.jsonl",
+      "sha256": "a01c990f263ab930c520796a529cd307200ceaba97f0c6c1ee0c5ed8cad34fb0",
+      "bytes": 36133
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/source/raw_probe.mjs",
+      "sha256": "1d1a730ee2ed427ba3d7e0003b045c4b67ce5052f25c0d59339581693fcdf128",
+      "bytes": 3247
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/source/release.py",
+      "sha256": "0aa0439991d4f2b6d4a189bdd16305d9f8b719df08ba375f4850c33d513adf2f",
+      "bytes": 11696
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/source/renal_cap.py",
+      "sha256": "568ddf0b86d3284bf5493c69e9f561ca017a6cad7076d5d94c2c42610f141683",
+      "bytes": 6566
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/source/right-lateral-sinus-exposure.vibe",
+      "sha256": "822d44f264c8f09f8d77ce223327cee0e5d2bc65d154decbc824ec8651fa1890",
+      "bytes": 44537
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/source/right-mortise.vibe",
+      "sha256": "652c05395811529e6b07e02d63e8b08d08376307ecdbd011c7767446e8b248db",
+      "bytes": 32409
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/source/right-posterior-subtalar.vibe",
+      "sha256": "b1b706c55650514c0da109a73b36b015dd3e9f69046cbf70840f96e00e9593ca",
+      "bytes": 83386
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/source/right-syndesmotic-recess.vibe",
+      "sha256": "bdfe16720afca28a71599cfea120b4e10bb9cd66567f3cbd76ca106281a6ed3f",
+      "bytes": 30566
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/source/semantics.py",
+      "sha256": "e51cfae02bc390b9d3d7f3d37d38d7c7c99dfde851b46f2e971043f3c676373c",
+      "bytes": 10134
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/source-register.json",
+      "sha256": "63972a12671e66f90e85fbfad3b97f0572f71f3e46b6b0eb45c5bd8146e7b08e",
+      "bytes": 3554
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/spatial-rules.n3",
+      "sha256": "4fb856a67ce04d5d22f176c333671950ac9de58ba92141a3c9cbb541307c0423",
+      "bytes": 406
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/export/species.md",
+      "sha256": "d474eb396338bd96f3669d2478ee79ba3e41e3c41403d787d7623ad4bf5e1c0f",
+      "bytes": 837
+    },
+    {
+      "path": "\\\\?\\C:\\github\\synth\\production\\anatomy-wave79\\limb-ankle-joints-bilateral-r3\\semantic-repair\\female-bilateral-talocrural-mortise-subtalar-tibiofibular-syndesmosis-deltoid-lateral-collateral-and-plantar-calcaneonavicular-spring-ligaments-skl2.compile.log",
+      "sha256": "cd22987a389d975136856f9ce0d24d624b019ea272afb1bcd42b1905864a8ba9",
+      "bytes": 1276
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/female-bilateral-talocrural-mortise-subtalar-tibiofibular-syndesmosis-deltoid-lateral-collateral-and-plantar-calcaneonavicular-spring-ligaments-skl2.hmc",
+      "sha256": "4413929f9dd6837b0f79856bd339635afbb1fe84f793ca31385960aeeb224ae1",
+      "bytes": 46677161
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/female-bilateral-talocrural-mortise-subtalar-tibiofibular-syndesmosis-deltoid-lateral-collateral-and-plantar-calcaneonavicular-spring-ligaments-skl2.html",
+      "sha256": "0db15f8eff1dee1fcefafe8cf10dd9d054423438163213e778e9938f0e69b358",
+      "bytes": 28454690
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/female-bilateral-talocrural-mortise-subtalar-tibiofibular-syndesmosis-deltoid-lateral-collateral-and-plantar-calcaneonavicular-spring-ligaments-skl2.q42",
+      "sha256": "f85309671f25dbd99d98480a85a67a6b31ba243e0fd799c6c2bbfe154f0aea0a",
+      "bytes": 12848
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/native-model-validation.json",
+      "sha256": "8d7b17eb75927ff371dfa3066b44611b5ecba9a854cbb93cb59f9b00ecb546ce",
+      "bytes": 3853
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/native-vault-readback.json",
+      "sha256": "5cc0544ef3e4621aa9579a5e6b9fc365cb5417e8e4edc57f71224bd72289817a",
+      "bytes": 65146
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/native-verify.json",
+      "sha256": "072af5ca0818d1632e099822890119d92850dbb87f667ed349931bc88c240387",
+      "bytes": 8090
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/pack.log",
+      "sha256": "034938bbc060be2cb7522e9c922a890906fa2de281c2b8acbc8d72b6eca61c86",
+      "bytes": 738
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/parameter-ledger.json",
+      "sha256": "a65649d6262660d5a94ecaf6dbebe77599dc092da41f38bb39e911e1eba22ebb",
+      "bytes": 5570
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/preview/front-view-assumed.png",
+      "sha256": "68256c9ace3608f06d392c12a2532b9d58dab0a8587e36e7a920ce23d9538324",
+      "bytes": 366546
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/preview/index.html",
+      "sha256": "8a912fccb54cadf9e5c514bd7dba5b0b3b9e3238632cae8e9cafd11ecce91a0a",
+      "bytes": 1602385
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/preview/review-receipt.json",
+      "sha256": "2625d6c7cec31f2b941b81f925678d47ce1db690d7ea74de0d4d979bea335fd0",
+      "bytes": 4039
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/preview/side-view-assumed.png",
+      "sha256": "0ef824ccef14980f4fc4d1c33babbd9be92dee4bac8f7b23f38c4caaa99855ae",
+      "bytes": 339341
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/preview/three-quarter-view-assumed.png",
+      "sha256": "c7e7deab1249bc95dbc58c5ba940f9e2f6b76b13358d3c40ab754cf6e04d254e",
+      "bytes": 478424
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/preview.log",
+      "sha256": "071747d07ece534e4d3180de1ce319e81dc9ddc3abccceeb18caf544672a3b4d",
+      "bytes": 132
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/semantic-repack-proof.json",
+      "sha256": "7722801e9de60cbbbf38f816cfba8e856bb7bf28b8d1b8fe8d10b12628514621",
+      "bytes": 3379
+    },
+    {
+      "path": "\\\\?\\C:\\github\\synth\\production\\anatomy-wave79\\limb-ankle-joints-bilateral-r3\\semantic-repair\\strict\\female-bilateral-talocrural-mortise-subtalar-tibiofibular-syndesmosis-deltoid-lateral-collateral-and-plantar-calcaneonavicular-spring-ligaments-skl2.hmc",
+      "sha256": "4413929f9dd6837b0f79856bd339635afbb1fe84f793ca31385960aeeb224ae1",
+      "bytes": 46677161
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/strict-members.json",
+      "sha256": "c6a8b7f4c31c680b0673a25edd881c2c6b5ae7d50e22467da46d88d03c557599",
+      "bytes": 22594
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/strict.log",
+      "sha256": "fd1a5284ab4051ab79e8abfad3b7560c2f8009b94b27929463b428f3ccfa0f95",
+      "bytes": 498
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/target-review-inputs.json",
+      "sha256": "4db679ffc3dbd789fd1a78f5628bc63039584eb810577b11a39e8d363608df7c",
+      "bytes": 41580
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic_repair.py",
+      "sha256": "7bb27710aaaade9eec2114ea0610986451001f6cb8a94196f9174334c2b9be1b",
+      "bytes": 9978
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantics.py",
+      "sha256": "e51cfae02bc390b9d3d7f3d37d38d7c7c99dfde851b46f2e971043f3c676373c",
+      "bytes": 10134
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/native-target-and-plane-qualification.json",
+      "sha256": "135f460cc292f8e00e9ee8b832fff87c78701400b98243cc212c97246fb3c3f2",
+      "bytes": 26767
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/selection.json",
+      "sha256": "d2b4dfaf96b43df5d83a3bf5ca517e1306d495ec65f00b4d0456ed3b71150bbe",
+      "bytes": 8161
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/history/before-ontology-repair/producer-handoff.json",
+      "sha256": "a222e23d20a0ebac7e875b99cabdbfa4485b186a9b9ea199779ae7ebfcf60ea7",
+      "bytes": 103008
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/semantic-repair/published-semantic-repack-proof.json",
+      "sha256": "ff9f071960f7513b10d207fab874056d2613f68007e945a598b1cdf363831c42",
+      "bytes": 3441
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/publish_semantic_revision.py",
+      "sha256": "42b79db83982a9cdbf15c79abd77e57d4b7a50b2a337c4f138c1ca56d71ac6c4",
+      "bytes": 2258
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-ankle-joints-bilateral-r3/selection.json",
+      "sha256": "767c2e1459b44d7d26f19e71990227017398f3cbc03aa5ced14f21ff02ce8af3",
+      "bytes": 8217
+    }
+  ]
+}

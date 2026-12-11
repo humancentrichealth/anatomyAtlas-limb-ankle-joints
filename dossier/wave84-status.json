@@ -1,0 +1,9 @@
+{
+  "job": "LIMB-ANKLE-JOINTS",
+  "assetId": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-talocrural-mortise-subtalar-tibiofibular-syndesmosis-deltoid-lateral-collateral-and-plantar-calcaneonavicular-spring-ligaments-skl2:r3",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "Paired synthetic adult female distal tibia/fibula and hindfoot. Registered tibiotalar capsular reflection, posterior talocalcaneal synovial capsule and distal tibiofibular recess, deltoid complex, ATFL/CFL/PTFL, interosseous talocalcaneal and distal tibiofibular ligaments, and plantar calcaneonavicular spring bundles.",
+  "openScope": "Finite joint-preparation and synovial reflection windows. The lateral osseous sinus tarsi opens in the exposed separate chart; the posterior articular capsule has a distinct measured perimeter. Coordinate-matched ligament footprints and synthetic motion do not imply stress, full soft-tissue envelope reconstruction, donor measurements, diagnosis or visitor/clinical qualification. The tibiotalar-to-distal-syndesmotic continuity is verified through the exact joined native capsule, while locally closed diagnostic fields use finite section bounds. Actual coarse nearest-node wall shortcuts, when present, are separately measured in the proof.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave79\\limb-ankle-joints-bilateral-r3"
+}

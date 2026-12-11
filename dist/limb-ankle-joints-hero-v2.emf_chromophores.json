@@ -1,0 +1,38 @@
+{
+  "schema": "humancentrichealth.emf-chromophore-fit/v4",
+  "slug": "tibia_bone",
+  "tissue_profile": "skeletal",
+  "surface_rgba_textures_stored": 0,
+  "emf_field_kind": "0x0100",
+  "spectral_domain_nm": [
+    380.0,
+    780.0
+  ],
+  "observed_d65_reference_stats": {
+    "mean_srgb_for_jakob_uplift_only": [
+      0.6962,
+      0.6505,
+      0.5666
+    ],
+    "p10_srgb": [
+      0.5294,
+      0.4745,
+      0.3804
+    ],
+    "p90_srgb": [
+      0.8667,
+      0.8353,
+      0.7647
+    ]
+  },
+  "chromophore_volume_fractions": {
+    "oxyhemoglobin_fraction": 0.1447,
+    "deoxyhemoglobin_fraction": 0.024,
+    "bilirubin_biliverdin_fraction": 0.0382,
+    "hydroxyapatite_mineral_fraction": 0.6164,
+    "melanin_lipofuscin_fraction": 0.1063,
+    "water_collagen_scattering_fraction": 0.4074
+  },
+  "optical_ior": 1.56,
+  "subsurface_mean_free_path_mm": 0.85
+}
